@@ -1,0 +1,19 @@
+{
+  "itemGroup.aetherial_core": "Aetherial Core",
+  "block.aetherial_core.aetherial_altar": "Aetherial Altar",
+  "item.aetherial_core.resonance_tome": "Resonance Tome",
+  "item.aetherial_core.resonance_tome.tooltip": "Right-click to inspect your Age Resonance Tier and active RPG buffs.",
+  "container.aetherial_core.aetherial_altar": "Aetherial Altar",
+  "jei.aetherial_core.altar_infusion": "Aetherial Altar Infusion",
+  "jei.aetherial_core.energy": "%s FE",
+  "jei.aetherial_core.tier": "Age %s+",
+  "hud.aetherial_core.tier": "Resonance Tier %s",
+  "hud.aetherial_core.age0": "Age I: Dawn",
+  "hud.aetherial_core.age1": "Age II: Arcane",
+  "hud.aetherial_core.age2": "Age III: Alchemy",
+  "hud.aetherial_core.age3": "Age IV: Cataclysm",
+  "hud.aetherial_core.age4": "Age V: Singularity",
+  "hud.aetherial_core.age5": "Age V+: Ascended",
+  "msg.aetherial_core.tier_up": "§d[Aetherial Resonance] §fAwakened to §bTier %s §f(%s)! RPG Attributes & Max Health increased.",
+  "msg.aetherial_core.tome_status": "§d[Resonance Tome] §fCurrent Tier: §b%s/5 §7| §a+%s HP, +%s%% Speed, +%s Toughness, +%s%% Atk Spd, +%s Atk Dmg"
+}

@@ -1,0 +1,14 @@
+{
+  "type": "aetherial_core:altar_infusion",
+  "core": { "item": "aetherial:arcane_andesite_core" },
+  "ingredients": [
+    { "item": "ars_nouveau:source_gem" },
+    { "item": "botania:manasteel_ingot" },
+    { "item": "minecraft:amethyst_shard" },
+    { "item": "minecraft:ender_pearl" }
+  ],
+  "result": { "item": "aetherial:runic_mana_matrix", "count": 1 },
+  "energy": 4000,
+  "craft_time": 80,
+  "tier": 2
+}

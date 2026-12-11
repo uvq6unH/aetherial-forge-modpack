@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "aetherial_core:block/aetherial_altar_top",
+    "bottom": "aetherial_core:block/aetherial_altar_bottom",
+    "side": "aetherial_core:block/aetherial_altar_side"
+  }
+}

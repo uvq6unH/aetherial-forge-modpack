@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:book" },
+    { "item": "minecraft:amethyst_shard" },
+    { "item": "minecraft:lapis_lazuli" }
+  ],
+  "result": {
+    "item": "aetherial_core:resonance_tome",
+    "count": 1
+  }
+}

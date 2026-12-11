@@ -1,0 +1,14 @@
+{
+  "type": "aetherial_core:altar_infusion",
+  "core": { "item": "aetherial:valkyrie_crest" },
+  "ingredients": [
+    { "item": "aetherial:ignis_ember" },
+    { "item": "aetherial:leviathan_pearl" },
+    { "item": "aetherial:harbinger_core" },
+    { "item": "aetherial:monstrosity_heart" }
+  ],
+  "result": { "item": "aetherial:cataclysmic_heart_shard", "count": 1 },
+  "energy": 40000,
+  "craft_time": 160,
+  "tier": 4
+}

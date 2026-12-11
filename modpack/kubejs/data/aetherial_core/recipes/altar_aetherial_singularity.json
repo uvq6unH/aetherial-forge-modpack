@@ -1,0 +1,14 @@
+{
+  "type": "aetherial_core:altar_infusion",
+  "core": { "item": "aetherial:cataclysmic_heart_shard" },
+  "ingredients": [
+    { "item": "mekanism:pellet_antimatter" },
+    { "item": "ae2:singularity" },
+    { "item": "botania:gaia_ingot" },
+    { "item": "aetherial:alchemical_alloy_frame" }
+  ],
+  "result": { "item": "aetherial:aetherial_singularity", "count": 1 },
+  "energy": 80000,
+  "craft_time": 200,
+  "tier": 5
+}

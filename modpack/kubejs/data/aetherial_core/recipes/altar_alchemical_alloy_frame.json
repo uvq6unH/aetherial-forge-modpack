@@ -1,0 +1,14 @@
+{
+  "type": "aetherial_core:altar_infusion",
+  "core": { "item": "aetherial:runic_mana_matrix" },
+  "ingredients": [
+    { "item": "mekanism:alloy_infused" },
+    { "item": "create:brass_casing" },
+    { "item": "botania:terrasteel_ingot" },
+    { "item": "thermal:machine_frame" }
+  ],
+  "result": { "item": "aetherial:alchemical_alloy_frame", "count": 1 },
+  "energy": 16000,
+  "craft_time": 120,
+  "tier": 3
+}

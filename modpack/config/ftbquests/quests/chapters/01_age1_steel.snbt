@@ -189,6 +189,24 @@
 			x: 8.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["2000000000000009"]
+			description: ["{aetherial.quest.01_age1_steel.q11.desc}"]
+			id: "2000000000000011"
+			rewards: [{
+				id: "9200000000000011"
+				table_id: 1002L
+				type: "random"
+			}]
+			tasks: [{
+				id: "8200000000000011"
+				item: "aetherial_core:aetherial_altar"
+				type: "item"
+			}]
+			title: "{aetherial.quest.01_age1_steel.q11.title}"
+			x: 8.0d
+			y: -2.0d
+		}
 	]
 	title: "{aetherial.quest.ch1.title}"
 }

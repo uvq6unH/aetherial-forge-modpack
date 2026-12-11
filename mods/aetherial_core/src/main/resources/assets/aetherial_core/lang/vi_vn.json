@@ -1,0 +1,19 @@
+{
+  "itemGroup.aetherial_core": "Aetherial Core",
+  "block.aetherial_core.aetherial_altar": "Tế Đàn Aetherial",
+  "item.aetherial_core.resonance_tome": "Cẩm Nang Cộng Hưởng",
+  "item.aetherial_core.resonance_tome.tooltip": "Chuột phải để xem Cấp Cộng Hưởng (Resonance Tier) và chỉ số RPG hiện tại.",
+  "container.aetherial_core.aetherial_altar": "Tế Đàn Aetherial",
+  "jei.aetherial_core.altar_infusion": "Dung Hợp Tế Đàn Aetherial",
+  "jei.aetherial_core.energy": "%s FE",
+  "jei.aetherial_core.tier": "Chương %s+",
+  "hud.aetherial_core.tier": "Cộng Hưởng Cấp %s",
+  "hud.aetherial_core.age0": "Chương I: Bình Minh",
+  "hud.aetherial_core.age1": "Chương II: Huyền Thuật",
+  "hud.aetherial_core.age2": "Chương III: Giả Kim",
+  "hud.aetherial_core.age3": "Chương IV: Thảm Họa",
+  "hud.aetherial_core.age4": "Chương V: Điểm Kỳ Dị",
+  "hud.aetherial_core.age5": "Chương V+: Siêu Việt",
+  "msg.aetherial_core.tier_up": "§d[Cộng Hưởng Aetherial] §fThức tỉnh lên §bCấp %s §f(%s)! Đã tăng Máu tối đa & chỉ số RPG.",
+  "msg.aetherial_core.tome_status": "§d[Cẩm Nang Cộng Hưởng] §fCấp hiện tại: §b%s/5 §7| §a+%s Máu, +%s%% Tốc chạy, +%s Kháng giáp, +%s%% Tốc đánh, +%s Sát thương"
+}

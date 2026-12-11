@@ -36,19 +36,7 @@ ServerEvents.recipes(event => {
         ]).id('aetherial:create_source_gem_synthesis');
     }
 
-    // Age 2 -> Age 3 Catalyst: Runic Mana Matrix
-    if (has('ars_nouveau:source_gem') && has('botania:manasteel_ingot')) {
-        event.shaped('aetherial:runic_mana_matrix', [
-            'S M',
-            'ACA',
-            'M S'
-        ], {
-            S: 'ars_nouveau:source_gem',
-            M: 'botania:manasteel_ingot',
-            A: 'minecraft:amethyst_shard',
-            C: 'aetherial:arcane_andesite_core'
-        }).id('aetherial:age3_runic_mana_matrix');
-    }
+    // Age 2 -> Age 3, Age 3 -> Age 4, Age 4 -> Age 5, and Singularity are infused inside the Aetherial Altar (data/aetherial_core/recipes/altar_*.json)
 
     // Gate Mekanism Metallurgic Infuser behind Age 3 Runic Mana Matrix
     if (has('mekanism:metallurgic_infuser')) {
@@ -109,18 +97,20 @@ ServerEvents.recipes(event => {
         }).id('aetherial:gated_powah_energizing_orb');
     }
 
-    // Age 3 -> Age 4 Catalyst: Alchemical Alloy Frame
-    if (has('mekanism:alloy_infused') && has('create:brass_casing') && has('botania:terrasteel_ingot')) {
-        event.shaped('aetherial:alchemical_alloy_frame', [
-            'ABA',
-            'TMT',
-            'ABA'
+    // Gate Ad Astra NASA Workbench behind Age 4 Alchemical Alloy Frame
+    if (has('ad_astra:nasa_workbench') && has('ad_astra:steel_ingot')) {
+        event.remove({ output: 'ad_astra:nasa_workbench' });
+        event.shaped('ad_astra:nasa_workbench', [
+            'SRS',
+            'AFA',
+            'STS'
         ], {
-            A: 'mekanism:alloy_infused',
-            B: 'create:brass_casing',
-            T: 'botania:terrasteel_ingot',
-            M: 'aetherial:runic_mana_matrix'
-        }).id('aetherial:age4_alchemical_alloy_frame');
+            S: 'ad_astra:steel_ingot',
+            R: 'minecraft:redstone_torch',
+            A: 'create:mechanical_arm',
+            F: 'aetherial:alchemical_alloy_frame',
+            T: 'minecraft:crafting_table'
+        }).id('aetherial:gated_ad_astra_nasa_workbench');
     }
 
     // Gate AE2 ME Controller behind Age 4 Alchemical Alloy Frame + Harbinger Core
@@ -138,50 +128,7 @@ ServerEvents.recipes(event => {
         }).id('aetherial:gated_ae2_controller');
     }
 
-    // Gate Ad Astra NASA Workbench behind Age 4 Alchemical Alloy Frame
-    if (has('ad_astra:nasa_workbench') && has('ad_astra:steel_ingot')) {
-        event.remove({ output: 'ad_astra:nasa_workbench' });
-        event.shaped('ad_astra:nasa_workbench', [
-            'SRS',
-            'AFA',
-            'STS'
-        ], {
-            S: 'ad_astra:steel_ingot',
-            R: 'minecraft:redstone_torch',
-            A: 'create:mechanical_arm',
-            F: 'aetherial:alchemical_alloy_frame',
-            T: 'minecraft:crafting_table'
-        }).id('aetherial:gated_ad_astra_nasa_workbench');
-    }
-
-    // Age 4 -> Age 5 Catalyst: Cataclysmic Heart Shard (combines Boss Essences)
-    event.shaped('aetherial:cataclysmic_heart_shard', [
-        'IL ',
-        'HMV',
-        ' N '
-    ], {
-        I: 'aetherial:ignis_ember',
-        L: 'aetherial:leviathan_pearl',
-        H: 'aetherial:harbinger_core',
-        M: 'aetherial:monstrosity_heart',
-        V: 'aetherial:valkyrie_crest',
-        N: 'minecraft:nether_star'
-    }).id('aetherial:age5_cataclysmic_heart_shard');
-
-    // Age 5 Endgame: Aetherial Singularity
-    if (has('mekanism:pellet_antimatter') && has('ae2:singularity') && has('botania:gaia_ingot')) {
-        event.shaped('aetherial:aetherial_singularity', [
-            'PAS',
-            'GCG',
-            'SAP'
-        ], {
-            P: 'mekanism:pellet_antimatter',
-            A: 'aetherial:alchemical_alloy_frame',
-            S: 'ae2:singularity',
-            G: 'botania:gaia_ingot',
-            C: 'aetherial:cataclysmic_heart_shard'
-        }).id('aetherial:age5_aetherial_singularity');
-    }
+    // Age 4 -> Age 5 & Singularity recipes are crafted in the Aetherial Altar (see JEI Altar Infusion tab)
 
     // Multiplayer-resilient Boss Essence synthesis backups (high-cost)
     event.shaped('aetherial:valkyrie_crest', [

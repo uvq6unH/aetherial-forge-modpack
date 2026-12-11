@@ -152,6 +152,24 @@
 			x: 2.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["1000000000000001"]
+			description: ["{aetherial.quest.00_codex.q9.desc}"]
+			id: "1000000000000009"
+			rewards: [{
+				id: "9100000000000009"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "8100000000000009"
+				item: "aetherial_core:resonance_tome"
+				type: "item"
+			}]
+			title: "{aetherial.quest.00_codex.q9.title}"
+			x: -2.0d
+			y: -2.0d
+		}
 	]
 	title: "{aetherial.quest.ch0.title}"
 }

@@ -6,8 +6,12 @@ dist/*.zip
 # Keep .mrpack out of git history too (attach via GitHub Releases if needed)
 dist/
 
-# Rust build artifacts
+# Rust & Gradle build artifacts
 tools/packforge/target/
+mods/aetherial_core/.gradle/
+mods/aetherial_core/build/
+mods/aetherial_core/run/
+mods/aetherial_core/.idea/
 
 # OS & editor files
 .DS_Store

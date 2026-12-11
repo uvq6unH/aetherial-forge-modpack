@@ -34,3 +34,15 @@ jobs:
 
       - name: Lint modpack manifest, scripts, SNBT, JSON, and EN/VI lang parity
         run: ./tools/packforge/target/release/packforge --root . lint
+
+      - name: Set up Java 17 for aetherial_core mod check
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Build aetherial_core Forge mod jar
+        working-directory: mods/aetherial_core
+        run: |
+          chmod +x gradlew
+          ./gradlew build --no-daemon

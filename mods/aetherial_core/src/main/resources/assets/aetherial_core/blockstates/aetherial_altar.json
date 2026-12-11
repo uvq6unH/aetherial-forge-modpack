@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "lit=false": { "model": "aetherial_core:block/aetherial_altar" },
+    "lit=true": { "model": "aetherial_core:block/aetherial_altar" }
+  }
+}

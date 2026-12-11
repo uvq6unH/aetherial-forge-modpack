@@ -18,8 +18,8 @@ public final class ResonanceHudOverlay {
         String badge = "✦ " + label + " [T" + tier + "]";
         int textW = mc.font.width(badge);
         int x = 8;
-        int y = 8;
-        guiGraphics.fill(x - 3, y - 2, x + textW + 4, y + 11, 0x88140F22);
+        int y = screenHeight - 20;
+        guiGraphics.fill(x - 3, y - 2, x + textW + 4, y + 11, 0x99140F22);
         guiGraphics.drawString(mc.font, badge, x, y, 0xFF7BE8FF, true);
     };
 

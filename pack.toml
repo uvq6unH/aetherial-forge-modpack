@@ -1,7 +1,7 @@
 [pack]
 name = "Aetherial Forge: Echoes of Steel & Arcane"
 slug = "aetherial-forge"
-version = "1.1.0"
+version = "1.1.1"
 author = "Aetherial Forge Team"
 summary = "High-performance 250+ mod Hybrid Tech + Magic + RPG progression pack for Minecraft 1.20.1 Forge with Better Combat, Fresh Animations, KubeJS 5-Age gating, FTB Quests (EN/VI), and Rust packforge pipeline."
 minecraft_version = "1.20.1"

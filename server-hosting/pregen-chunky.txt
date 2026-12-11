@@ -1,0 +1,20 @@
+# Chunky Pre-Generation Commands (Run once in server console before inviting players)
+# Pre-generates a 2500-block radius in Overworld, 1500 in Nether, 1500 in End, and 1500 in Aether
+
+chunky world minecraft:overworld
+chunky center 0 0
+chunky radius 2500
+chunky start
+
+# Wait for Overworld to finish (check with `chunky progress`), then run:
+# chunky world minecraft:the_nether
+# chunky radius 1500
+# chunky start
+#
+# chunky world minecraft:the_end
+# chunky radius 1500
+# chunky start
+#
+# chunky world aether:the_aether
+# chunky radius 1500
+# chunky start

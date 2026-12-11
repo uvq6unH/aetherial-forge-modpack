@@ -325,6 +325,15 @@ fn build_server_zip(
     zip.start_file("start-server.sh", opts)?;
     zip.write_all(start_sh.as_bytes())?;
 
+    if let Some(repo_root) = modpack_dir.parent() {
+        for host_file in ["pregen-chunky.txt", "README-HOSTING.md"] {
+            let p = repo_root.join("server-hosting").join(host_file);
+            if p.exists() {
+                add_file_to_zip(&mut zip, host_file, &p, opts)?;
+            }
+        }
+    }
+
     zip.finish()?;
     println!("  Built Dedicated Server pack: {}", out_path.display());
     Ok(())

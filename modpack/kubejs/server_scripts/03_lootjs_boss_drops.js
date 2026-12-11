@@ -6,6 +6,9 @@ LootJS.modifiers(event => {
         { entity: 'cataclysm:the_harbinger', item: 'aetherial:harbinger_core' },
         { entity: 'cataclysm:netherite_monstrosity', item: 'aetherial:monstrosity_heart' },
         { entity: 'aether:valkyrie_queen', item: 'aetherial:valkyrie_crest' },
+        { entity: 'blue_skies:summoner', item: 'aetherial:valkyrie_crest' },
+        { entity: 'blue_skies:alchemist', item: 'aetherial:leviathan_pearl' },
+        { entity: 'undergarden:forgotten_guardian', item: 'aetherial:monstrosity_heart' },
         { entity: 'minecraft:ender_dragon', item: 'aetherial:harbinger_core' },
         { entity: 'minecraft:wither', item: 'aetherial:ignis_ember' }
     ];
@@ -15,4 +18,3 @@ LootJS.modifiers(event => {
             .addLoot(LootEntry.of(entry.item).when(c => c.randomChance(1.0)));
     });
 });
-

@@ -1,0 +1,36 @@
+name: Packforge CI
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-and-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust stable
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo registry & build
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            tools/packforge/target
+          key: ${{ runner.os }}-cargo-${{ hashFiles('tools/packforge/Cargo.lock') }}
+
+      - name: Run packforge unit tests
+        run: cargo test --manifest-path tools/packforge/Cargo.toml
+
+      - name: Build packforge CLI
+        run: cargo build --release --manifest-path tools/packforge/Cargo.toml
+
+      - name: Lint modpack manifest, scripts, SNBT, JSON, and EN/VI lang parity
+        run: ./tools/packforge/target/release/packforge --root . lint

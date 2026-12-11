@@ -274,13 +274,13 @@ fn build_server_zip(
         add_file_to_zip(&mut zip, &dest, cached, opts)?;
     }
 
-    // Copy server-relevant directories only (skip resourcepacks & shaderpacks)
+    // Copy server-relevant directories only (skip client-only packs & options.txt)
     add_dir_to_zip(
         &mut zip,
         modpack_dir,
         "",
         opts,
-        &["resourcepacks", "shaderpacks"],
+        &["resourcepacks", "shaderpacks", "options.txt"],
     )?;
 
     let jvm_args = "\

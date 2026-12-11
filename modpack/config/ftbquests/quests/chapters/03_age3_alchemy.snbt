@@ -9,43 +9,221 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["3000000000000002"]
-			description: ["{aetherial.quest.ch3.q1.desc}"]
+			dependencies: ["3000000000000012"]
+			description: ["{aetherial.quest.03_age3_alchemy.q1.desc}"]
 			id: "4000000000000001"
 			rewards: [{
-				count: 4
-				id: "4100000000000001"
-				item: "mekanism:alloy_infused"
-				type: "item"
+				id: "9400000000000001"
+				table_id: 1003L
+				type: "random"
 			}]
 			tasks: [{
-				id: "4200000000000001"
+				id: "8400000000000001"
 				item: "mekanism:metallurgic_infuser"
 				type: "item"
 			}]
-			title: "{aetherial.quest.ch3.q1.title}"
+			title: "{aetherial.quest.03_age3_alchemy.q1.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["4000000000000001"]
-			description: ["{aetherial.quest.ch3.q2.desc}"]
+			description: ["{aetherial.quest.03_age3_alchemy.q2.desc}"]
 			id: "4000000000000002"
 			rewards: [{
-				id: "4100000000000002"
+				id: "9400000000000002"
 				type: "xp"
-				xp: 400
+				xp: 150
 			}]
 			tasks: [{
-				id: "4200000000000002"
+				id: "8400000000000002"
+				item: "mekanism:enrichment_chamber"
+				type: "item"
+			}]
+			title: "{aetherial.quest.03_age3_alchemy.q2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000000000002"]
+			description: ["{aetherial.quest.03_age3_alchemy.q3.desc}"]
+			id: "4000000000000003"
+			rewards: [{
+				id: "9400000000000003"
+				table_id: 1003L
+				type: "random"
+			}]
+			tasks: [{
+				id: "8400000000000003"
+				item: "mekanism:digital_miner"
+				type: "item"
+			}]
+			title: "{aetherial.quest.03_age3_alchemy.q3.title}"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000012"]
+			description: ["{aetherial.quest.03_age3_alchemy.q4.desc}"]
+			id: "4000000000000004"
+			rewards: [{
+				id: "9400000000000004"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "8400000000000004"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			title: "{aetherial.quest.03_age3_alchemy.q4.title}"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4000000000000004"]
+			description: ["{aetherial.quest.03_age3_alchemy.q5.desc}"]
+			id: "4000000000000005"
+			rewards: [{
+				id: "9400000000000005"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "8400000000000005"
+				item: "thermal:machine_pulverizer"
+				type: "item"
+			}]
+			title: "{aetherial.quest.03_age3_alchemy.q5.title}"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4000000000000005"]
+			description: ["{aetherial.quest.03_age3_alchemy.q6.desc}"]
+			id: "4000000000000006"
+			rewards: [{
+				id: "9400000000000006"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "8400000000000006"
+				item: "pneumaticcraft:air_compressor"
+				type: "item"
+			}]
+			title: "{aetherial.quest.03_age3_alchemy.q6.title}"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000012"]
+			description: ["{aetherial.quest.03_age3_alchemy.q7.desc}"]
+			id: "4000000000000007"
+			rewards: [{
+				id: "9400000000000007"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "8400000000000007"
+				item: "powah:energizing_orb"
+				type: "item"
+			}]
+			title: "{aetherial.quest.03_age3_alchemy.q7.title}"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4000000000000007"]
+			description: ["{aetherial.quest.03_age3_alchemy.q8.desc}"]
+			id: "4000000000000008"
+			rewards: [{
+				id: "9400000000000008"
+				table_id: 1003L
+				type: "random"
+			}]
+			tasks: [{
+				id: "8400000000000008"
+				item: "mysticalagriculture:infusion_altar"
+				type: "item"
+			}]
+			title: "{aetherial.quest.03_age3_alchemy.q8.title}"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4000000000000008"]
+			description: ["{aetherial.quest.03_age3_alchemy.q9.desc}"]
+			id: "4000000000000009"
+			rewards: [{
+				id: "9400000000000009"
+				type: "xp"
+				xp: 220
+			}]
+			tasks: [{
+				id: "8400000000000009"
+				item: "botania:terra_plate"
+				type: "item"
+			}]
+			title: "{aetherial.quest.03_age3_alchemy.q9.title}"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4000000000000009"]
+			description: ["{aetherial.quest.03_age3_alchemy.q10.desc}"]
+			id: "4000000000000010"
+			rewards: [{
+				id: "9400000000000010"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "8400000000000010"
+				item: "undergarden:catalyst"
+				type: "item"
+			}]
+			title: "{aetherial.quest.03_age3_alchemy.q10.title}"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4000000000000006"]
+			description: ["{aetherial.quest.03_age3_alchemy.q11.desc}"]
+			id: "4000000000000011"
+			rewards: [{
+				id: "9400000000000011"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "8400000000000011"
+				item: "deeperdarker:heart_of_the_deep"
+				type: "item"
+			}]
+			title: "{aetherial.quest.03_age3_alchemy.q11.title}"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4000000000000002", "4000000000000009"]
+			description: ["{aetherial.quest.03_age3_alchemy.q12.desc}"]
+			id: "4000000000000012"
+			rewards: [{
+				id: "9400000000000012"
+				table_id: 1004L
+				type: "random"
+			}]
+			tasks: [{
+				id: "8400000000000012"
 				item: "aetherial:alchemical_alloy_frame"
 				type: "item"
 			}]
-			title: "{aetherial.quest.ch3.q2.title}"
-			x: 2.5d
+			title: "{aetherial.quest.03_age3_alchemy.q12.title}"
+			x: 8.0d
 			y: 0.0d
 		}
 	]
 	title: "{aetherial.quest.ch3.title}"
 }
-

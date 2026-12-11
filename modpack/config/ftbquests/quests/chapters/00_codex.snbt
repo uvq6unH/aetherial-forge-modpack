@@ -9,60 +9,149 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["{aetherial.quest.ch0.q1.desc}"]
+			description: ["{aetherial.quest.00_codex.q1.desc}"]
 			id: "1000000000000001"
 			rewards: [{
-				id: "1100000000000001"
-				item: "minecraft:bread"
 				count: 8
+				id: "9100000000000001"
+				item: "minecraft:bread"
 				type: "item"
 			}]
 			tasks: [{
-				id: "1200000000000001"
-				title: "{aetherial.quest.ch0.q1.title}"
+				id: "8100000000000001"
+				title: "{aetherial.quest.00_codex.q1.title}"
 				type: "checkmark"
 			}]
-			title: "{aetherial.quest.ch0.q1.title}"
+			title: "{aetherial.quest.00_codex.q1.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["1000000000000001"]
-			description: ["{aetherial.quest.ch0.q2.desc}"]
+			description: ["{aetherial.quest.00_codex.q2.desc}"]
 			id: "1000000000000002"
 			rewards: [{
-				id: "1100000000000002"
+				id: "9100000000000002"
 				type: "xp"
-				xp: 50
+				xp: 75
 			}]
 			tasks: [{
-				id: "1200000000000002"
-				item: "minecraft:wooden_sword"
+				id: "8100000000000002"
+				item: "simplyswords:iron_cutlass"
 				type: "item"
 			}]
-			title: "{aetherial.quest.ch0.q2.title}"
+			title: "{aetherial.quest.00_codex.q2.title}"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["1000000000000001"]
-			description: ["{aetherial.quest.ch0.q3.desc}"]
+			description: ["{aetherial.quest.00_codex.q3.desc}"]
 			id: "1000000000000003"
 			rewards: [{
-				id: "1100000000000003"
+				id: "9100000000000003"
 				type: "xp"
 				xp: 50
 			}]
 			tasks: [{
-				id: "1200000000000003"
-				title: "{aetherial.quest.ch0.q3.title}"
+				id: "8100000000000003"
+				title: "{aetherial.quest.00_codex.q3.title}"
 				type: "checkmark"
 			}]
-			title: "{aetherial.quest.ch0.q3.title}"
+			title: "{aetherial.quest.00_codex.q3.title}"
 			x: 0.0d
 			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000000003"]
+			description: ["{aetherial.quest.00_codex.q4.desc}"]
+			id: "1000000000000004"
+			rewards: [{
+				id: "9100000000000004"
+				table_id: 1001L
+				type: "random"
+			}]
+			tasks: [{
+				id: "8100000000000004"
+				title: "{aetherial.quest.00_codex.q4.title}"
+				type: "checkmark"
+			}]
+			title: "{aetherial.quest.00_codex.q4.title}"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000000001"]
+			description: ["{aetherial.quest.00_codex.q5.desc}"]
+			id: "1000000000000005"
+			rewards: [{
+				id: "9100000000000005"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "8100000000000005"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "{aetherial.quest.00_codex.q5.title}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000005"]
+			description: ["{aetherial.quest.00_codex.q6.desc}"]
+			id: "1000000000000006"
+			rewards: [{
+				id: "9100000000000006"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "8100000000000006"
+				item: "naturescompass:naturescompass"
+				type: "item"
+			}]
+			title: "{aetherial.quest.00_codex.q6.title}"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000000001"]
+			description: ["{aetherial.quest.00_codex.q7.desc}"]
+			id: "1000000000000007"
+			rewards: [{
+				id: "9100000000000007"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "8100000000000007"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			title: "{aetherial.quest.00_codex.q7.title}"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1000000000000007"]
+			description: ["{aetherial.quest.00_codex.q8.desc}"]
+			id: "1000000000000008"
+			rewards: [{
+				id: "9100000000000008"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "8100000000000008"
+				item: "farmersdelight:cooking_pot"
+				type: "item"
+			}]
+			title: "{aetherial.quest.00_codex.q8.title}"
+			x: 2.0d
+			y: -2.0d
 		}
 	]
 	title: "{aetherial.quest.ch0.title}"
 }
-

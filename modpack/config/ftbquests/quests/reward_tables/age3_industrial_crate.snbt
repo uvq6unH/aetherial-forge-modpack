@@ -1,0 +1,12 @@
+{
+	id: "00000000000003EB"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{ count: 4, item: "mekanism:alloy_infused", weight: 10.0f }
+		{ count: 8, item: "create:brass_ingot", weight: 10.0f }
+		{ count: 4, item: "minecraft:redstone_block", weight: 10.0f }
+		{ count: 4, item: "minecraft:diamond", weight: 8.0f }
+	]
+	title: "{aetherial.reward.age3}"
+}

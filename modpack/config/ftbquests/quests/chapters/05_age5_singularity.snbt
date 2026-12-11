@@ -9,24 +9,131 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["5000000000000002"]
-			description: ["{aetherial.quest.ch5.q1.desc}"]
+			dependencies: ["5000000000000011"]
+			description: ["{aetherial.quest.05_age5_singularity.q1.desc}"]
 			id: "6000000000000001"
 			rewards: [{
-				id: "6100000000000001"
+				id: "9600000000000001"
 				type: "xp"
-				xp: 2500
+				xp: 500
 			}]
 			tasks: [{
-				id: "6200000000000001"
+				id: "8600000000000001"
+				item: "mekanism:pellet_antimatter"
+				type: "item"
+			}]
+			title: "{aetherial.quest.05_age5_singularity.q1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5000000000000011"]
+			description: ["{aetherial.quest.05_age5_singularity.q2.desc}"]
+			id: "6000000000000002"
+			rewards: [{
+				id: "9600000000000002"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "8600000000000002"
+				item: "ae2:singularity"
+				type: "item"
+			}]
+			title: "{aetherial.quest.05_age5_singularity.q2.title}"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5000000000000011"]
+			description: ["{aetherial.quest.05_age5_singularity.q3.desc}"]
+			id: "6000000000000003"
+			rewards: [{
+				id: "9600000000000003"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				id: "8600000000000003"
+				item: "botania:gaia_ingot"
+				type: "item"
+			}]
+			title: "{aetherial.quest.05_age5_singularity.q3.title}"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6000000000000001"]
+			description: ["{aetherial.quest.05_age5_singularity.q4.desc}"]
+			id: "6000000000000004"
+			rewards: [{
+				id: "9600000000000004"
+				type: "xp"
+				xp: 600
+			}]
+			tasks: [{
+				id: "8600000000000004"
+				item: "mekanism:meka_tool"
+				type: "item"
+			}]
+			title: "{aetherial.quest.05_age5_singularity.q4.title}"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6000000000000003"]
+			description: ["{aetherial.quest.05_age5_singularity.q5.desc}"]
+			id: "6000000000000005"
+			rewards: [{
+				id: "9600000000000005"
+				type: "xp"
+				xp: 600
+			}]
+			tasks: [{
+				id: "8600000000000005"
+				item: "mysticalagriculture:awakening_altar"
+				type: "item"
+			}]
+			title: "{aetherial.quest.05_age5_singularity.q5.title}"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6000000000000002"]
+			description: ["{aetherial.quest.05_age5_singularity.q6.desc}"]
+			id: "6000000000000006"
+			rewards: [{
+				id: "9600000000000006"
+				type: "xp"
+				xp: 600
+			}]
+			tasks: [{
+				id: "8600000000000006"
+				item: "ars_nouveau:archmage_spell_book"
+				type: "item"
+			}]
+			title: "{aetherial.quest.05_age5_singularity.q6.title}"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6000000000000001", "6000000000000002", "6000000000000003"]
+			description: ["{aetherial.quest.05_age5_singularity.q7.desc}"]
+			id: "6000000000000007"
+			rewards: [{
+				id: "9600000000000007"
+				type: "xp"
+				xp: 5000
+			}]
+			tasks: [{
+				id: "8600000000000007"
 				item: "aetherial:aetherial_singularity"
 				type: "item"
 			}]
-			title: "{aetherial.quest.ch5.q1.title}"
-			x: 0.0d
+			title: "{aetherial.quest.05_age5_singularity.q7.title}"
+			x: 6.0d
 			y: 0.0d
 		}
 	]
 	title: "{aetherial.quest.ch5.title}"
 }
-

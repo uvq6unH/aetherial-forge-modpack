@@ -9,42 +9,189 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["3000000000000002"]
-			description: ["{aetherial.quest.ch6.q1.desc}"]
+			dependencies: ["3000000000000012"]
+			description: ["{aetherial.quest.06_boss_bounties.q1.desc}"]
 			id: "7000000000000001"
 			rewards: [{
-				id: "7100000000000001"
-				type: "xp"
-				xp: 500
+				id: "9700000000000001"
+				table_id: 1003L
+				type: "random"
 			}]
 			tasks: [{
-				id: "7200000000000001"
+				id: "8700000000000001"
 				item: "aetherial:ignis_ember"
 				type: "item"
 			}]
-			title: "{aetherial.quest.ch6.q1.title}"
+			title: "{aetherial.quest.06_boss_bounties.q1.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["4000000000000002"]
-			description: ["{aetherial.quest.ch6.q2.desc}"]
+			dependencies: ["4000000000000012"]
+			description: ["{aetherial.quest.06_boss_bounties.q2.desc}"]
 			id: "7000000000000002"
 			rewards: [{
-				id: "7100000000000002"
-				type: "xp"
-				xp: 600
+				id: "9700000000000002"
+				table_id: 1004L
+				type: "random"
 			}]
 			tasks: [{
-				id: "7200000000000002"
+				id: "8700000000000002"
 				item: "aetherial:leviathan_pearl"
 				type: "item"
 			}]
-			title: "{aetherial.quest.ch6.q2.title}"
-			x: 2.5d
+			title: "{aetherial.quest.06_boss_bounties.q2.title}"
+			x: 2.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["4000000000000012"]
+			description: ["{aetherial.quest.06_boss_bounties.q3.desc}"]
+			id: "7000000000000003"
+			rewards: [{
+				id: "9700000000000003"
+				table_id: 1004L
+				type: "random"
+			}]
+			tasks: [{
+				id: "8700000000000003"
+				item: "aetherial:harbinger_core"
+				type: "item"
+			}]
+			title: "{aetherial.quest.06_boss_bounties.q3.title}"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000000000012"]
+			description: ["{aetherial.quest.06_boss_bounties.q4.desc}"]
+			id: "7000000000000004"
+			rewards: [{
+				id: "9700000000000004"
+				table_id: 1003L
+				type: "random"
+			}]
+			tasks: [{
+				id: "8700000000000004"
+				item: "aetherial:monstrosity_heart"
+				type: "item"
+			}]
+			title: "{aetherial.quest.06_boss_bounties.q4.title}"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000011"]
+			description: ["{aetherial.quest.06_boss_bounties.q5.desc}"]
+			id: "7000000000000005"
+			rewards: [{
+				id: "9700000000000005"
+				table_id: 1002L
+				type: "random"
+			}]
+			tasks: [{
+				id: "8700000000000005"
+				item: "aetherial:valkyrie_crest"
+				type: "item"
+			}]
+			title: "{aetherial.quest.06_boss_bounties.q5.title}"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000001"]
+			description: ["{aetherial.quest.06_boss_bounties.q6.desc}"]
+			id: "7000000000000006"
+			rewards: [{
+				id: "9700000000000006"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "8700000000000006"
+				type: "kill"
+				value: 1L
+			}]
+			title: "{aetherial.quest.06_boss_bounties.q6.title}"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7000000000000006"]
+			description: ["{aetherial.quest.06_boss_bounties.q7.desc}"]
+			id: "7000000000000007"
+			rewards: [{
+				id: "9700000000000007"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "8700000000000007"
+				type: "kill"
+				value: 1L
+			}]
+			title: "{aetherial.quest.06_boss_bounties.q7.title}"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7000000000000005"]
+			description: ["{aetherial.quest.06_boss_bounties.q8.desc}"]
+			id: "7000000000000008"
+			rewards: [{
+				id: "9700000000000008"
+				type: "xp"
+				xp: 350
+			}]
+			tasks: [{
+				entity: "blue_skies:summoner"
+				id: "8700000000000008"
+				type: "kill"
+				value: 1L
+			}]
+			title: "{aetherial.quest.06_boss_bounties.q8.title}"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7000000000000008"]
+			description: ["{aetherial.quest.06_boss_bounties.q9.desc}"]
+			id: "7000000000000009"
+			rewards: [{
+				id: "9700000000000009"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				entity: "undergarden:forgotten_guardian"
+				id: "8700000000000009"
+				type: "kill"
+				value: 1L
+			}]
+			title: "{aetherial.quest.06_boss_bounties.q9.title}"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7000000000000001", "7000000000000002", "7000000000000003"]
+			description: ["{aetherial.quest.06_boss_bounties.q10.desc}"]
+			id: "7000000000000010"
+			rewards: [{
+				id: "9700000000000010"
+				type: "xp"
+				xp: 1000
+			}]
+			tasks: [{
+				id: "8700000000000010"
+				item: "cataclysm:ignitium_ingot"
+				type: "item"
+			}]
+			title: "{aetherial.quest.06_boss_bounties.q10.title}"
+			x: 8.0d
+			y: 2.0d
 		}
 	]
 	title: "{aetherial.quest.ch6.title}"
 }
-

@@ -1,9 +1,8 @@
-// Aetherial Forge — 5-Age Hybrid Tech + Magic + RPG Recipe Progression
+// Aetherial Forge — 5-Age Hybrid Tech + Magic + RPG Recipe Progression & Co-op Balance
 ServerEvents.recipes(event => {
     const has = id => Item.exists(id);
 
     // Age 1 -> Age 2 Catalyst: Arcane Andesite Core
-    // Bridges early survival & Create kinetics into Ars Nouveau / Iron's Spells
     if (has('create:andesite_alloy') && has('create:precision_mechanism')) {
         event.shaped('aetherial:arcane_andesite_core', [
             'AQ ',
@@ -28,8 +27,16 @@ ServerEvents.recipes(event => {
         }).id('aetherial:age2_arcane_andesite_core_fallback');
     }
 
+    // Create + Ars Nouveau bridge: automated Source Gem synthesis in Age 2
+    if (has('ars_nouveau:source_gem') && event.recipes.create) {
+        event.recipes.create.mixing('2x ars_nouveau:source_gem', [
+            'minecraft:amethyst_shard',
+            'minecraft:lapis_lazuli',
+            'aetherial:arcane_andesite_core'
+        ]).id('aetherial:create_source_gem_synthesis');
+    }
+
     // Age 2 -> Age 3 Catalyst: Runic Mana Matrix
-    // Requires Ars Nouveau + Botania + Age 2 Core
     if (has('ars_nouveau:source_gem') && has('botania:manasteel_ingot')) {
         event.shaped('aetherial:runic_mana_matrix', [
             'S M',
@@ -72,6 +79,36 @@ ServerEvents.recipes(event => {
         }).id('aetherial:gated_thermal_machine_frame');
     }
 
+    // Co-op Balance: Gate Mystical Agriculture Infusion Altar behind Age 3 Runic Mana Matrix
+    if (has('mysticalagriculture:infusion_altar') && has('mysticalagriculture:prosperity_ingot')) {
+        event.remove({ output: 'mysticalagriculture:infusion_altar' });
+        event.shaped('mysticalagriculture:infusion_altar', [
+            'GWG',
+            ' M ',
+            'PPP'
+        ], {
+            G: 'minecraft:gold_ingot',
+            W: 'minecraft:red_wool',
+            M: 'aetherial:runic_mana_matrix',
+            P: 'mysticalagriculture:prosperity_ingot'
+        }).id('aetherial:gated_mystical_infusion_altar');
+    }
+
+    // Gate Powah Energizing Orb behind Age 3 Runic Mana Matrix
+    if (has('powah:energizing_orb') && has('powah:dielectric_casing')) {
+        event.remove({ output: 'powah:energizing_orb' });
+        event.shaped('powah:energizing_orb', [
+            'GGG',
+            'GMG',
+            'DCD'
+        ], {
+            G: '#forge:glass',
+            M: 'aetherial:runic_mana_matrix',
+            D: 'powah:dielectric_casing',
+            C: 'powah:dielectric_rod_horizontal'
+        }).id('aetherial:gated_powah_energizing_orb');
+    }
+
     // Age 3 -> Age 4 Catalyst: Alchemical Alloy Frame
     if (has('mekanism:alloy_infused') && has('create:brass_casing') && has('botania:terrasteel_ingot')) {
         event.shaped('aetherial:alchemical_alloy_frame', [
@@ -86,7 +123,7 @@ ServerEvents.recipes(event => {
         }).id('aetherial:age4_alchemical_alloy_frame');
     }
 
-    // Gate AE2 ME Controller behind Age 4 Alchemical Alloy Frame + Harbinger/Nether Star
+    // Gate AE2 ME Controller behind Age 4 Alchemical Alloy Frame + Harbinger Core
     if (has('ae2:controller') && has('ae2:engineering_processor')) {
         event.remove({ output: 'ae2:controller' });
         event.shaped('ae2:controller', [
@@ -99,6 +136,22 @@ ServerEvents.recipes(event => {
             C: 'ae2:fluix_crystal',
             F: 'aetherial:alchemical_alloy_frame'
         }).id('aetherial:gated_ae2_controller');
+    }
+
+    // Gate Ad Astra NASA Workbench behind Age 4 Alchemical Alloy Frame
+    if (has('ad_astra:nasa_workbench') && has('ad_astra:steel_ingot')) {
+        event.remove({ output: 'ad_astra:nasa_workbench' });
+        event.shaped('ad_astra:nasa_workbench', [
+            'SRS',
+            'AFA',
+            'STS'
+        ], {
+            S: 'ad_astra:steel_ingot',
+            R: 'minecraft:redstone_torch',
+            A: 'create:mechanical_arm',
+            F: 'aetherial:alchemical_alloy_frame',
+            T: 'minecraft:crafting_table'
+        }).id('aetherial:gated_ad_astra_nasa_workbench');
     }
 
     // Age 4 -> Age 5 Catalyst: Cataclysmic Heart Shard (combines Boss Essences)
@@ -130,7 +183,7 @@ ServerEvents.recipes(event => {
         }).id('aetherial:age5_aetherial_singularity');
     }
 
-    // Alternative Boss Essence synthesis via Netherite + Nether Star for multiplayer resilience
+    // Multiplayer-resilient Boss Essence synthesis backups (high-cost)
     event.shaped('aetherial:valkyrie_crest', [
         'GFE',
         'FNF',
@@ -141,5 +194,24 @@ ServerEvents.recipes(event => {
         E: 'minecraft:emerald',
         N: 'minecraft:nether_star'
     }).id('aetherial:backup_valkyrie_crest');
-});
 
+    event.shaped('aetherial:leviathan_pearl', [
+        'PHP',
+        'HNH',
+        'PHP'
+    ], {
+        P: 'minecraft:prismarine_crystals',
+        H: 'minecraft:heart_of_the_sea',
+        N: 'minecraft:nether_star'
+    }).id('aetherial:backup_leviathan_pearl');
+
+    event.shaped('aetherial:monstrosity_heart', [
+        'BNB',
+        'NSN',
+        'BNB'
+    ], {
+        B: 'minecraft:blaze_rod',
+        N: 'minecraft:netherite_ingot',
+        S: 'minecraft:nether_star'
+    }).id('aetherial:backup_monstrosity_heart');
+});

@@ -1,0 +1,11 @@
+resourcePacks:["vanilla","mod_resources","file/FreshAnimations_v1.11.2_1.20+.zip"]
+incompatibleResourcePacks:[]
+renderDistance:10
+simulationDistance:8
+maxFps:260
+enableVsync:true
+entityDistanceScaling:1.0
+biomeBlendRadius:2
+particles:1
+graphicsMode:1
+ao:true

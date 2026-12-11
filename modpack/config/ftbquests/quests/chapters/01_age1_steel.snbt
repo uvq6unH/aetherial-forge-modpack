@@ -10,43 +10,185 @@
 	quests: [
 		{
 			dependencies: ["1000000000000001"]
-			description: ["{aetherial.quest.ch1.q1.desc}"]
+			description: ["{aetherial.quest.01_age1_steel.q1.desc}"]
 			id: "2000000000000001"
 			rewards: [{
-				count: 4
-				id: "2100000000000001"
+				count: 8
+				id: "9200000000000001"
 				item: "create:andesite_alloy"
 				type: "item"
 			}]
 			tasks: [{
-				count: 8L
-				id: "2200000000000001"
+				id: "8200000000000001"
 				item: "create:andesite_alloy"
 				type: "item"
 			}]
-			title: "{aetherial.quest.ch1.q1.title}"
+			title: "{aetherial.quest.01_age1_steel.q1.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2000000000000001"]
-			description: ["{aetherial.quest.ch1.q2.desc}"]
+			description: ["{aetherial.quest.01_age1_steel.q2.desc}"]
 			id: "2000000000000002"
 			rewards: [{
-				id: "2100000000000002"
+				id: "9200000000000002"
+				type: "xp"
+				xp: 80
+			}]
+			tasks: [{
+				id: "8200000000000002"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			title: "{aetherial.quest.01_age1_steel.q2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000002"]
+			description: ["{aetherial.quest.01_age1_steel.q3.desc}"]
+			id: "2000000000000003"
+			rewards: [{
+				id: "9200000000000003"
+				table_id: 1001L
+				type: "random"
+			}]
+			tasks: [{
+				id: "8200000000000003"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			title: "{aetherial.quest.01_age1_steel.q3.title}"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000003"]
+			description: ["{aetherial.quest.01_age1_steel.q4.desc}"]
+			id: "2000000000000004"
+			rewards: [{
+				id: "9200000000000004"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "8200000000000004"
+				item: "create:mechanical_mixer"
+				type: "item"
+			}]
+			title: "{aetherial.quest.01_age1_steel.q4.title}"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2000000000000004"]
+			description: ["{aetherial.quest.01_age1_steel.q5.desc}"]
+			id: "2000000000000005"
+			rewards: [{
+				id: "9200000000000005"
+				type: "xp"
+				xp: 120
+			}]
+			tasks: [{
+				id: "8200000000000005"
+				item: "create:blaze_burner"
+				type: "item"
+			}]
+			title: "{aetherial.quest.01_age1_steel.q5.title}"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2000000000000003", "2000000000000005"]
+			description: ["{aetherial.quest.01_age1_steel.q6.desc}"]
+			id: "2000000000000006"
+			rewards: [{
+				id: "9200000000000006"
+				table_id: 1001L
+				type: "random"
+			}]
+			tasks: [{
+				id: "8200000000000006"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			title: "{aetherial.quest.01_age1_steel.q6.title}"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000001"]
+			description: ["{aetherial.quest.01_age1_steel.q7.desc}"]
+			id: "2000000000000007"
+			rewards: [{
+				id: "9200000000000007"
+				type: "xp"
+				xp: 80
+			}]
+			tasks: [{
+				id: "8200000000000007"
+				item: "spartanweaponry:iron_halberd"
+				type: "item"
+			}]
+			title: "{aetherial.quest.01_age1_steel.q7.title}"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2000000000000007"]
+			description: ["{aetherial.quest.01_age1_steel.q8.desc}"]
+			id: "2000000000000008"
+			rewards: [{
+				id: "9200000000000008"
 				type: "xp"
 				xp: 150
 			}]
 			tasks: [{
-				id: "2200000000000002"
+				id: "8200000000000008"
+				item: "create:steam_engine"
+				type: "item"
+			}]
+			title: "{aetherial.quest.01_age1_steel.q8.title}"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2000000000000006"]
+			description: ["{aetherial.quest.01_age1_steel.q9.desc}"]
+			id: "2000000000000009"
+			rewards: [{
+				id: "9200000000000009"
+				table_id: 1002L
+				type: "random"
+			}]
+			tasks: [{
+				id: "8200000000000009"
 				item: "aetherial:arcane_andesite_core"
 				type: "item"
 			}]
-			title: "{aetherial.quest.ch1.q2.title}"
-			x: 2.5d
+			title: "{aetherial.quest.01_age1_steel.q9.title}"
+			x: 8.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000009"]
+			description: ["{aetherial.quest.01_age1_steel.q10.desc}"]
+			id: "2000000000000010"
+			rewards: [{
+				id: "9200000000000010"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "8200000000000010"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			title: "{aetherial.quest.01_age1_steel.q10.title}"
+			x: 8.0d
+			y: 2.0d
 		}
 	]
 	title: "{aetherial.quest.ch1.title}"
 }
-

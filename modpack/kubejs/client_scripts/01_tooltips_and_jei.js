@@ -1,9 +1,26 @@
-// Aetherial Forge — Age Progression Tooltips & JEI Info
+// Aetherial Forge — Localized Progression Tooltips & JEI Information Tabs
 ItemEvents.tooltip(event => {
-    event.add('aetherial:arcane_andesite_core', Text.aqua('Age II Catalyst — Bridges Create Kinetics & Arcane Magic'));
-    event.add('aetherial:runic_mana_matrix', Text.lightPurple('Age III Catalyst — Unlocks Mekanism & Thermal Industrial Alchemy'));
-    event.add('aetherial:alchemical_alloy_frame', Text.gold('Age IV Catalyst — Unlocks AE2 & Cataclysmic Ascension'));
-    event.add('aetherial:cataclysmic_heart_shard', Text.red('Age V Catalyst — Forged from Five Boss Essences'));
-    event.add('aetherial:aetherial_singularity', Text.darkPurple('Age V Endgame — Pinnacle of Tech, Magic & RPG Mastery'));
+    event.add('aetherial:arcane_andesite_core', Text.translate('aetherial.tooltip.arcane_andesite_core').aqua());
+    event.add('aetherial:runic_mana_matrix', Text.translate('aetherial.tooltip.runic_mana_matrix').lightPurple());
+    event.add('aetherial:alchemical_alloy_frame', Text.translate('aetherial.tooltip.alchemical_alloy_frame').gold());
+    event.add('aetherial:cataclysmic_heart_shard', Text.translate('aetherial.tooltip.cataclysmic_heart_shard').red());
+    event.add('aetherial:aetherial_singularity', Text.translate('aetherial.tooltip.aetherial_singularity').darkPurple());
+
+    [
+        'aetherial:ignis_ember',
+        'aetherial:leviathan_pearl',
+        'aetherial:harbinger_core',
+        'aetherial:monstrosity_heart',
+        'aetherial:valkyrie_crest'
+    ].forEach(id => {
+        event.add(id, Text.translate('aetherial.tooltip.boss_essence').yellow());
+    });
 });
 
+JEIAddedEvents.information(event => {
+    event.addItem('aetherial:arcane_andesite_core', Text.translate('aetherial.jei.arcane_andesite_core'));
+    event.addItem('aetherial:runic_mana_matrix', Text.translate('aetherial.jei.runic_mana_matrix'));
+    event.addItem('aetherial:alchemical_alloy_frame', Text.translate('aetherial.jei.alchemical_alloy_frame'));
+    event.addItem('aetherial:cataclysmic_heart_shard', Text.translate('aetherial.jei.cataclysmic_heart_shard'));
+    event.addItem('aetherial:aetherial_singularity', Text.translate('aetherial.jei.aetherial_singularity'));
+});

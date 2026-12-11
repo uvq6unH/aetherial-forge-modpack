@@ -1,0 +1,12 @@
+{
+	id: "00000000000003E9"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ count: 8, item: "minecraft:iron_ingot", weight: 10.0f }
+		{ count: 8, item: "create:andesite_alloy", weight: 10.0f }
+		{ count: 12, item: "minecraft:cooked_beef", weight: 10.0f }
+		{ count: 32, item: "minecraft:torch", weight: 10.0f }
+	]
+	title: "{aetherial.reward.age1}"
+}

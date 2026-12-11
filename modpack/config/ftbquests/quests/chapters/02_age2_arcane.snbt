@@ -9,52 +9,221 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["2000000000000002"]
-			description: ["{aetherial.quest.ch2.q1.desc}"]
+			dependencies: ["2000000000000009"]
+			description: ["{aetherial.quest.02_age2_arcane.q1.desc}"]
 			id: "3000000000000001"
 			rewards: [{
-				count: 4
-				id: "3100000000000001"
-				item: "ars_nouveau:source_gem"
+				id: "9300000000000001"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "8300000000000001"
+				item: "ars_nouveau:novice_spell_book"
 				type: "item"
 			}]
-			tasks: [
-				{
-					count: 4L
-					id: "3200000000000001"
-					item: "ars_nouveau:source_gem"
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "3200000000000002"
-					item: "botania:manasteel_ingot"
-					type: "item"
-				}
-			]
-			title: "{aetherial.quest.ch2.q1.title}"
+			title: "{aetherial.quest.02_age2_arcane.q1.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["3000000000000001"]
-			description: ["{aetherial.quest.ch2.q2.desc}"]
+			description: ["{aetherial.quest.02_age2_arcane.q2.desc}"]
 			id: "3000000000000002"
 			rewards: [{
-				id: "3100000000000002"
-				type: "xp"
-				xp: 250
+				id: "9300000000000002"
+				table_id: 1002L
+				type: "random"
 			}]
 			tasks: [{
-				id: "3200000000000003"
+				id: "8300000000000002"
+				item: "ars_nouveau:imbuement_chamber"
+				type: "item"
+			}]
+			title: "{aetherial.quest.02_age2_arcane.q2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000002"]
+			description: ["{aetherial.quest.02_age2_arcane.q3.desc}"]
+			id: "3000000000000003"
+			rewards: [{
+				id: "9300000000000003"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "8300000000000003"
+				item: "ars_nouveau:enchanting_apparatus"
+				type: "item"
+			}]
+			title: "{aetherial.quest.02_age2_arcane.q3.title}"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000001"]
+			description: ["{aetherial.quest.02_age2_arcane.q4.desc}"]
+			id: "3000000000000004"
+			rewards: [{
+				id: "9300000000000004"
+				type: "xp"
+				xp: 120
+			}]
+			tasks: [{
+				id: "8300000000000004"
+				item: "irons_spellbooks:copper_spell_book"
+				type: "item"
+			}]
+			title: "{aetherial.quest.02_age2_arcane.q4.title}"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2000000000000009"]
+			description: ["{aetherial.quest.02_age2_arcane.q5.desc}"]
+			id: "3000000000000005"
+			rewards: [{
+				id: "9300000000000005"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "8300000000000005"
+				item: "botania:pure_daisy"
+				type: "item"
+			}]
+			title: "{aetherial.quest.02_age2_arcane.q5.title}"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000005"]
+			description: ["{aetherial.quest.02_age2_arcane.q6.desc}"]
+			id: "3000000000000006"
+			rewards: [{
+				id: "9300000000000006"
+				type: "xp"
+				xp: 120
+			}]
+			tasks: [{
+				id: "8300000000000006"
+				item: "botania:mana_pool"
+				type: "item"
+			}]
+			title: "{aetherial.quest.02_age2_arcane.q6.title}"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000006"]
+			description: ["{aetherial.quest.02_age2_arcane.q7.desc}"]
+			id: "3000000000000007"
+			rewards: [{
+				id: "9300000000000007"
+				table_id: 1002L
+				type: "random"
+			}]
+			tasks: [{
+				id: "8300000000000007"
+				item: "botania:manasteel_ingot"
+				type: "item"
+			}]
+			title: "{aetherial.quest.02_age2_arcane.q7.title}"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000004"]
+			description: ["{aetherial.quest.02_age2_arcane.q8.desc}"]
+			id: "3000000000000008"
+			rewards: [{
+				id: "9300000000000008"
+				type: "xp"
+				xp: 120
+			}]
+			tasks: [{
+				id: "8300000000000008"
+				item: "forbidden_arcanus:arcane_crystal"
+				type: "item"
+			}]
+			title: "{aetherial.quest.02_age2_arcane.q8.title}"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000000008"]
+			description: ["{aetherial.quest.02_age2_arcane.q9.desc}"]
+			id: "3000000000000009"
+			rewards: [{
+				id: "9300000000000009"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "8300000000000009"
+				item: "bloodmagic:altar"
+				type: "item"
+			}]
+			title: "{aetherial.quest.02_age2_arcane.q9.title}"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000000007"]
+			description: ["{aetherial.quest.02_age2_arcane.q10.desc}"]
+			id: "3000000000000010"
+			rewards: [{
+				id: "9300000000000010"
+				type: "xp"
+				xp: 120
+			}]
+			tasks: [{
+				id: "8300000000000010"
+				item: "occultism:dictionary_of_spirits"
+				type: "item"
+			}]
+			title: "{aetherial.quest.02_age2_arcane.q10.title}"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000003"]
+			description: ["{aetherial.quest.02_age2_arcane.q11.desc}"]
+			id: "3000000000000011"
+			rewards: [{
+				id: "9300000000000011"
+				table_id: 1002L
+				type: "random"
+			}]
+			tasks: [{
+				id: "8300000000000011"
+				item: "aether:altar"
+				type: "item"
+			}]
+			title: "{aetherial.quest.02_age2_arcane.q11.title}"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000003", "3000000000000007"]
+			description: ["{aetherial.quest.02_age2_arcane.q12.desc}"]
+			id: "3000000000000012"
+			rewards: [{
+				id: "9300000000000012"
+				table_id: 1003L
+				type: "random"
+			}]
+			tasks: [{
+				id: "8300000000000012"
 				item: "aetherial:runic_mana_matrix"
 				type: "item"
 			}]
-			title: "{aetherial.quest.ch2.q2.title}"
-			x: 2.5d
+			title: "{aetherial.quest.02_age2_arcane.q12.title}"
+			x: 8.0d
 			y: 0.0d
 		}
 	]
 	title: "{aetherial.quest.ch2.title}"
 }
-

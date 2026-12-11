@@ -1,0 +1,8 @@
+# Aetherial Forge — Tuned Low/Medium Preset for Complementary Unbound (High FPS + Clean Lighting)
+shadowDistance=112.0
+SHADOW_QUALITY=1
+CLOUD_STYLE_DEFINE=1
+WATER_REFLECTION_QUALITY=1
+BLOOM=true
+LIGHT_SHAFT_QUALITY=1
+FXAA_ENABLED=false

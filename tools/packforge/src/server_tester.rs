@@ -164,7 +164,10 @@ pub fn run_server_test(
                         break;
                     }
                 }
-                if (line.contains("[KubeJS/") || line.contains("[KubeJS "))
+                if (line.contains("[KubeJS/")
+                    || line.contains("[KubeJS Server/")
+                    || line.contains("[KubeJS Startup/")
+                    || line.contains("ScriptException"))
                     && (line.contains("/ERROR]") || line.contains("ScriptException"))
                 {
                     kubejs_errors.push(line.clone());

@@ -1,0 +1,12 @@
+{
+	id: "00000000000003EC"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{ count: 4, item: "minecraft:netherite_scrap", weight: 8.0f }
+		{ count: 16, item: "ae2:fluix_crystal", weight: 10.0f }
+		{ count: 1, item: "minecraft:enchanted_golden_apple", weight: 4.0f }
+		{ count: 2, item: "botania:terrasteel_ingot", weight: 6.0f }
+	]
+	title: "{aetherial.reward.age4}"
+}

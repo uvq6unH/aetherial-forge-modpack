@@ -1,0 +1,52 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "01_age1_steel"
+	group: "0100000000000001"
+	icon: "create:andesite_alloy"
+	id: "0200000000000001"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1000000000000001"]
+			description: ["{aetherial.quest.ch1.q1.desc}"]
+			id: "2000000000000001"
+			rewards: [{
+				count: 4
+				id: "2100000000000001"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "2200000000000001"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			title: "{aetherial.quest.ch1.q1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000001"]
+			description: ["{aetherial.quest.ch1.q2.desc}"]
+			id: "2000000000000002"
+			rewards: [{
+				id: "2100000000000002"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "2200000000000002"
+				item: "aetherial:arcane_andesite_core"
+				type: "item"
+			}]
+			title: "{aetherial.quest.ch1.q2.title}"
+			x: 2.5d
+			y: 0.0d
+		}
+	]
+	title: "{aetherial.quest.ch1.title}"
+}
+

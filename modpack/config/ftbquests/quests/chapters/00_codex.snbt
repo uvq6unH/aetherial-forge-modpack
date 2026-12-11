@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "00_codex"
+	group: "0100000000000001"
+	icon: "minecraft:writable_book"
+	id: "0200000000000000"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["{aetherial.quest.ch0.q1.desc}"]
+			id: "1000000000000001"
+			rewards: [{
+				id: "1100000000000001"
+				item: "minecraft:bread"
+				count: 8
+				type: "item"
+			}]
+			tasks: [{
+				id: "1200000000000001"
+				title: "{aetherial.quest.ch0.q1.title}"
+				type: "checkmark"
+			}]
+			title: "{aetherial.quest.ch0.q1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000001"]
+			description: ["{aetherial.quest.ch0.q2.desc}"]
+			id: "1000000000000002"
+			rewards: [{
+				id: "1100000000000002"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1200000000000002"
+				item: "minecraft:wooden_sword"
+				type: "item"
+			}]
+			title: "{aetherial.quest.ch0.q2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000001"]
+			description: ["{aetherial.quest.ch0.q3.desc}"]
+			id: "1000000000000003"
+			rewards: [{
+				id: "1100000000000003"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1200000000000003"
+				title: "{aetherial.quest.ch0.q3.title}"
+				type: "checkmark"
+			}]
+			title: "{aetherial.quest.ch0.q3.title}"
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+	title: "{aetherial.quest.ch0.title}"
+}
+

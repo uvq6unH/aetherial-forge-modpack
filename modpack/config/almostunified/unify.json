@@ -1,0 +1,37 @@
+{
+  "modPriorities": [
+    "minecraft",
+    "kubejs",
+    "mekanism",
+    "thermal",
+    "create",
+    "immersiveengineering",
+    "ad_astra",
+    "ae2"
+  ],
+  "stoneStrata": [
+    "stone",
+    "nether",
+    "deepslate",
+    "granite",
+    "diorite",
+    "andesite"
+  ],
+  "materials": [
+    "copper",
+    "tin",
+    "lead",
+    "silver",
+    "nickel",
+    "uranium",
+    "steel",
+    "bronze",
+    "electrum",
+    "invar",
+    "constantan",
+    "sulfur",
+    "osmium"
+  ],
+  "hideJeiItems": true
+}
+

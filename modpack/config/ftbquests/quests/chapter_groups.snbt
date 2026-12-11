@@ -1,0 +1,13 @@
+{
+	chapter_groups: [
+		{
+			id: "0100000000000001"
+			title: "{aetherial.quest.group.main}"
+		}
+		{
+			id: "0100000000000002"
+			title: "{aetherial.quest.group.side}"
+		}
+	]
+}
+

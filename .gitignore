@@ -1,0 +1,15 @@
+# Build & download caches (rebuilt by `packforge resolve` & `packforge build`)
+.cache/
+.test-server/
+dist/*.zip
+
+# Keep .mrpack out of git history too (attach via GitHub Releases if needed)
+dist/
+
+# Rust build artifacts
+tools/packforge/target/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "05_age5_singularity"
+	group: "0100000000000001"
+	icon: "aetherial:aetherial_singularity"
+	id: "0200000000000005"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5000000000000002"]
+			description: ["{aetherial.quest.ch5.q1.desc}"]
+			id: "6000000000000001"
+			rewards: [{
+				id: "6100000000000001"
+				type: "xp"
+				xp: 2500
+			}]
+			tasks: [{
+				id: "6200000000000001"
+				item: "aetherial:aetherial_singularity"
+				type: "item"
+			}]
+			title: "{aetherial.quest.ch5.q1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	title: "{aetherial.quest.ch5.title}"
+}
+

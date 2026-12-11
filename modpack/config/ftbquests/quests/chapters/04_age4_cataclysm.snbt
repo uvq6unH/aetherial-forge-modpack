@@ -1,0 +1,51 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "octagon"
+	filename: "04_age4_cataclysm"
+	group: "0100000000000001"
+	icon: "ae2:controller"
+	id: "0200000000000004"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4000000000000002"]
+			description: ["{aetherial.quest.ch4.q1.desc}"]
+			id: "5000000000000001"
+			rewards: [{
+				count: 8
+				id: "5100000000000001"
+				item: "ae2:fluix_glass_cable"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5200000000000001"
+				item: "ae2:controller"
+				type: "item"
+			}]
+			title: "{aetherial.quest.ch4.q1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5000000000000001"]
+			description: ["{aetherial.quest.ch4.q2.desc}"]
+			id: "5000000000000002"
+			rewards: [{
+				id: "5100000000000002"
+				type: "xp"
+				xp: 800
+			}]
+			tasks: [{
+				id: "5200000000000002"
+				item: "aetherial:cataclysmic_heart_shard"
+				type: "item"
+			}]
+			title: "{aetherial.quest.ch4.q2.title}"
+			x: 2.5d
+			y: 0.0d
+		}
+	]
+	title: "{aetherial.quest.ch4.title}"
+}
+

@@ -1,0 +1,1128 @@
+[pack]
+name = "Aetherial Forge: Echoes of Steel & Arcane"
+slug = "aetherial-forge"
+version = "1.0.0"
+author = "Aetherial Forge Team"
+summary = "High-performance 250+ mod Hybrid Tech + Magic + RPG progression pack for Minecraft 1.20.1 Forge with Better Combat, Fresh Animations, KubeJS 5-Age gating, FTB Quests (EN/VI), and Rust packforge pipeline."
+minecraft_version = "1.20.1"
+forge_version = "47.4.29"
+
+# ============================================================
+# 1. PERFORMANCE, MEMORY & SERVER STABILITY
+# ============================================================
+[[mods]]
+slug = "embeddium"
+category = "optimization"
+side = "client"
+
+[[mods]]
+slug = "rubidium-extra"
+category = "optimization"
+side = "client"
+
+[[mods]]
+slug = "textrues-embeddium-options"
+category = "optimization"
+side = "client"
+
+[[mods]]
+slug = "oculus"
+category = "optimization"
+side = "client"
+
+[[mods]]
+slug = "modernfix"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "ferrite-core"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "radium"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "immediatelyfast"
+category = "optimization"
+side = "client"
+
+[[mods]]
+slug = "entityculling"
+category = "optimization"
+side = "client"
+
+[[mods]]
+slug = "badoptimizations"
+category = "optimization"
+side = "client"
+
+[[mods]]
+slug = "clumps"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "fastworkbench"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "fastfurnace"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "fastleafdecay"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "packet-fixer"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "spark"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "chunky"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "servercore"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "ai-improvements"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "dynamic-fps"
+category = "optimization"
+side = "client"
+
+[[mods]]
+slug = "fast-ip-ping"
+category = "optimization"
+side = "client"
+
+[[mods]]
+slug = "rrls"
+category = "optimization"
+side = "client"
+
+[[mods]]
+slug = "log-begone"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "fix-experience-bug"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "attributefix"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "max-health-fix"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "modelfix"
+category = "optimization"
+side = "client"
+
+# ============================================================
+# 2. ANIMATIONS, COMBAT & IMMERSION
+# ============================================================
+[[mods]]
+slug = "better-combat"
+category = "animation_combat"
+side = "both"
+
+[[mods]]
+slug = "playeranimator"
+category = "animation_combat"
+side = "both"
+
+[[mods]]
+slug = "entity-model-features"
+category = "animation_combat"
+side = "client"
+
+[[mods]]
+slug = "entitytexturefeatures"
+category = "animation_combat"
+side = "client"
+
+[[mods]]
+slug = "not-enough-animations"
+category = "animation_combat"
+side = "client"
+
+[[mods]]
+slug = "first-person-model"
+category = "animation_combat"
+side = "client"
+
+[[mods]]
+slug = "itemphysic-lite"
+category = "animation_combat"
+side = "client"
+
+[[mods]]
+slug = "cameraoverhaul"
+category = "animation_combat"
+side = "client"
+
+[[mods]]
+slug = "sound-physics-remastered"
+category = "animation_combat"
+side = "client"
+
+[[mods]]
+slug = "ryoamiclights"
+category = "animation_combat"
+side = "client"
+
+[[mods]]
+slug = "particular-reforged"
+category = "animation_combat"
+side = "client"
+
+[[mods]]
+slug = "falling-leaves"
+category = "animation_combat"
+side = "client"
+
+[[mods]]
+slug = "wavey-capes"
+category = "animation_combat"
+side = "client"
+
+[[mods]]
+slug = "3dskinlayers"
+category = "animation_combat"
+side = "client"
+
+[[mods]]
+slug = "ambientsounds"
+category = "animation_combat"
+side = "client"
+
+# ============================================================
+# 3. TECH, AUTOMATION & LOGISTICS
+# ============================================================
+[[mods]]
+slug = "create"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "create-steam-n-rails"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "createaddition"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "create-enchantment-industry"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "slice-and-dice"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "create-stuff-additions"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "create-new-age"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "create-connected"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "create-ore-excavation"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "create-big-cannons"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "create-central-kitchen"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "mekanism"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "mekanism-generators"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "mekanism-tools"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "thermal-foundation"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "thermal-expansion"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "thermal-dynamics"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "thermal-cultivation"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "thermal-innovation"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "ae2"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "applied-energistics-2-wireless-terminals"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "applied-botanics"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "pneumaticcraft-repressurized"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "powah"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "rftools-base"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "rftools-builder"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "rftools-utility"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "xnet"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "pipez"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "modular-routers"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "entangled"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "ad-astra"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "sophisticated-backpacks"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "sophisticated-storage"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "functional-storage"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "iron-chests"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "iron-furnaces"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "ender-storage"
+category = "tech"
+side = "both"
+
+[[mods]]
+slug = "trash-cans"
+category = "tech"
+side = "both"
+
+# ============================================================
+# 4. MAGIC & ARCANE
+# ============================================================
+[[mods]]
+slug = "ars-nouveau"
+category = "magic"
+side = "both"
+
+[[mods]]
+slug = "ars-creo"
+category = "magic"
+side = "both"
+
+[[mods]]
+slug = "botania"
+category = "magic"
+side = "both"
+
+[[mods]]
+slug = "irons-spells-n-spellbooks"
+category = "magic"
+side = "both"
+
+[[mods]]
+slug = "forbidden-arcanus"
+category = "magic"
+side = "both"
+
+[[mods]]
+slug = "occultism"
+category = "magic"
+side = "both"
+
+[[mods]]
+slug = "blood-magic"
+category = "magic"
+side = "both"
+
+[[mods]]
+slug = "hexerei"
+category = "magic"
+side = "both"
+
+[[mods]]
+slug = "reliquary-reincarnations"
+category = "magic"
+side = "both"
+
+[[mods]]
+slug = "artifacts"
+category = "magic"
+side = "both"
+
+[[mods]]
+slug = "enigmatic-legacy"
+category = "magic"
+side = "both"
+
+[[mods]]
+slug = "evilcraft"
+category = "magic"
+side = "both"
+
+[[mods]]
+slug = "mahou-tsukai"
+category = "magic"
+side = "both"
+
+[[mods]]
+slug = "mystical-agriculture"
+category = "magic"
+side = "both"
+
+[[mods]]
+slug = "mystical-agradditions"
+category = "magic"
+side = "both"
+
+# ============================================================
+# 5. RPG, BOSSES, DIMENSIONS & WORLDGEN
+# ============================================================
+[[mods]]
+slug = "l_enders-cataclysm"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "aether"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "deeperdarker"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "the-undergarden"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "blue-skies"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "alexs-mobs"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "alexs-caves"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "borninchaos"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "mutant-monsters"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "stalwart-dungeons"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "aquamirae"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "mowzies-mobs"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "ice-and-fire-dragons"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "apotheosis"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "simply-swords"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "spartan-weaponry"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "spartan-shields"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "majruszs-progressive-difficulty"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "majruszs-enchantments"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "progressive-bosses"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "terralith"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "incendium"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "nullscape"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "regions-unexplored"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "yungs-better-dungeons"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "yungs-better-strongholds"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "yungs-better-mineshafts"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "yungs-better-nether-fortresses"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "yungs-better-end-island"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "yungs-better-ocean-monuments"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "yungs-better-desert-temples"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "yungs-better-jungle-temples"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "yungs-better-witch-huts"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "when-dungeons-arise"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "towns-and-towers"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "dungeons-enhanced"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "structory"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "structory-towers"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "explorify"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "waystones"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "lootr"
+category = "worldgen"
+side = "both"
+
+[[mods]]
+slug = "aquaculture"
+category = "worldgen"
+side = "both"
+
+# ============================================================
+# 6. QUESTING, SCRIPTING, UNIFICATION, FOOD & MULTIPLAYER QOL
+# ============================================================
+[[mods]]
+slug = "kubejs"
+category = "progression"
+side = "both"
+
+[[mods]]
+slug = "rhino"
+category = "progression"
+side = "both"
+
+[[mods]]
+slug = "architectury-api"
+category = "progression"
+side = "both"
+
+[[mods]]
+slug = "lootjs"
+category = "progression"
+side = "both"
+
+[[mods]]
+slug = "probejs"
+category = "progression"
+side = "both"
+
+[[mods]]
+slug = "almostunified"
+category = "progression"
+side = "both"
+
+[[mods]]
+slug = "polymorph"
+category = "progression"
+side = "both"
+
+[[mods]]
+slug = "ftb-quests-optimizer"
+category = "progression"
+side = "both"
+
+[[mods]]
+slug = "jei"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "just-enough-resources-jer"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "jade"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "appleskin"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "xaeros-world-map"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "xaeros-minimap"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "simple-voice-chat"
+category = "multiplayer"
+side = "both"
+
+[[mods]]
+slug = "carry-on"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "controlling"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "searchables"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "mouse-tweaks"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "inventory-profiles-next"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "crafting-tweaks"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "natures-compass"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "explorers-compass"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "comforts"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "farmers-delight"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "nethers-delight"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "ends-delight"
+category = "ui_qol"
+side = "both"
+pinned_version_id = "FHVQqUkN"
+
+[[mods]]
+slug = "toast-control"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "patchouli"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "curios"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "enchantment-descriptions"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "equipment-compare"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "legendary-tooltips"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "better-advancements"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "modern-ui"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "rightclickharvest"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "corpse"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "quark"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "supplementaries"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "netherportalfix"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "shulkerboxtooltip"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "chat-heads"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "no-chat-reports"
+category = "multiplayer"
+side = "both"
+
+[[mods]]
+slug = "cherished-worlds"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "visual-workbench"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "handcrafted"
+category = "building"
+side = "both"
+
+[[mods]]
+slug = "framedblocks"
+category = "building"
+side = "both"
+
+[[mods]]
+slug = "chipped"
+category = "building"
+side = "both"
+
+[[mods]]
+slug = "rechiseled"
+category = "building"
+side = "both"
+
+[[mods]]
+slug = "torchmaster"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "travel-anchors"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "betterf3"
+category = "ui_qol"
+side = "client"
+
+[[mods]]
+slug = "kubejs-create"
+category = "progression"
+side = "both"
+
+[[mods]]
+slug = "kubejs-thermal"
+category = "progression"
+side = "both"
+
+[[mods]]
+slug = "just-enough-professions-jep"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "trashslot"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "immersive-armors"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "fallingtree"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "charm-of-undying"
+category = "rpg"
+side = "both"
+
+[[mods]]
+slug = "fastsuite"
+category = "optimization"
+side = "both"
+
+[[mods]]
+slug = "easy-villagers"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "easy-piglins"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "loot-beams"
+category = "animation_combat"
+side = "client"
+
+[[mods]]
+slug = "better-third-person"
+category = "animation_combat"
+side = "client"
+
+[[mods]]
+slug = "trading-post"
+category = "ui_qol"
+side = "both"
+
+[[mods]]
+slug = "stoneworks"
+category = "building"
+side = "both"
+
+[[mods]]
+slug = "kotlin-for-forge"
+category = "library"
+side = "both"
+
+[[mods]]
+slug = "bookshelf-lib"
+category = "library"
+side = "both"
+
+[[mods]]
+slug = "irons-lib"
+category = "library"
+side = "both"
+
+[[mods]]
+slug = "obscure-api"
+category = "library"
+side = "both"
+
+# ============================================================
+# 7. FTB SUITE FROM PUBLIC MAVEN (FTB QUESTS / TEAMS / CHUNKS)
+# ============================================================
+[[maven_mods]]
+id = "ftb-library"
+repo_url = "https://maven.ftb.dev/releases"
+group = "dev.ftb.mods"
+artifact = "ftb-library-forge"
+version_prefix = "2001."
+category = "progression"
+side = "both"
+
+[[maven_mods]]
+id = "ftb-teams"
+repo_url = "https://maven.ftb.dev/releases"
+group = "dev.ftb.mods"
+artifact = "ftb-teams-forge"
+version_prefix = "2001."
+category = "progression"
+side = "both"
+
+[[maven_mods]]
+id = "ftb-quests"
+repo_url = "https://maven.ftb.dev/releases"
+group = "dev.ftb.mods"
+artifact = "ftb-quests-forge"
+version_prefix = "2001."
+category = "progression"
+side = "both"
+
+[[maven_mods]]
+id = "ftb-chunks"
+repo_url = "https://maven.ftb.dev/releases"
+group = "dev.ftb.mods"
+artifact = "ftb-chunks-forge"
+version_prefix = "2001."
+category = "multiplayer"
+side = "both"
+
+[[maven_mods]]
+id = "ftb-xmod-compat"
+repo_url = "https://maven.ftb.dev/releases"
+group = "dev.ftb.mods"
+artifact = "ftb-xmod-compat-forge"
+version_prefix = "2.1."
+category = "progression"
+side = "both"
+
+# ============================================================
+# 8. CLIENT VISUAL ASSETS (ANIMATION PACK + SHADER)
+# ============================================================
+[[assets]]
+slug = "fresh-animations"
+kind = "resourcepack"
+side = "client"
+
+[[assets]]
+slug = "complementary-unbound"
+kind = "shader"
+side = "client"

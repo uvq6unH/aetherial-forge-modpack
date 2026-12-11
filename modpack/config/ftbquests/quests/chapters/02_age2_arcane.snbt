@@ -1,0 +1,60 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "02_age2_arcane"
+	group: "0100000000000001"
+	icon: "ars_nouveau:source_gem"
+	id: "0200000000000002"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2000000000000002"]
+			description: ["{aetherial.quest.ch2.q1.desc}"]
+			id: "3000000000000001"
+			rewards: [{
+				count: 4
+				id: "3100000000000001"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "3200000000000001"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3200000000000002"
+					item: "botania:manasteel_ingot"
+					type: "item"
+				}
+			]
+			title: "{aetherial.quest.ch2.q1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000001"]
+			description: ["{aetherial.quest.ch2.q2.desc}"]
+			id: "3000000000000002"
+			rewards: [{
+				id: "3100000000000002"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "3200000000000003"
+				item: "aetherial:runic_mana_matrix"
+				type: "item"
+			}]
+			title: "{aetherial.quest.ch2.q2.title}"
+			x: 2.5d
+			y: 0.0d
+		}
+	]
+	title: "{aetherial.quest.ch2.title}"
+}
+

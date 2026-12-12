@@ -19,6 +19,8 @@ pub struct BuildOutputs {
     pub mrpack_path: PathBuf,
     pub curseforge_path: PathBuf,
     pub server_pack_path: PathBuf,
+    pub overrides_path: PathBuf,
+    pub tlauncher_path: PathBuf,
 }
 
 pub fn build_all(
@@ -63,15 +65,21 @@ pub fn build_all(
     let mrpack_path = dist_dir.join(format!("{}.mrpack", base_name));
     let curseforge_path = dist_dir.join(format!("{}-curseforge.zip", base_name));
     let server_pack_path = dist_dir.join(format!("{}-server.zip", base_name));
+    let overrides_path = dist_dir.join(format!("{}-overrides.zip", base_name));
+    let tlauncher_path = dist_dir.join(format!("{}-tlauncher.zip", base_name));
 
     build_mrpack(lock, modpack_dir, &cached_files, &mrpack_path)?;
     build_curseforge_zip(lock, modpack_dir, &cached_files, &curseforge_path)?;
     build_server_zip(lock, modpack_dir, &cached_files, &server_pack_path)?;
+    build_overrides_zip(lock, modpack_dir, &cached_files, &overrides_path)?;
+    build_tlauncher_zip(lock, modpack_dir, &cached_files, &tlauncher_path)?;
 
     Ok(BuildOutputs {
         mrpack_path,
         curseforge_path,
         server_pack_path,
+        overrides_path,
+        tlauncher_path,
     })
 }
 
@@ -326,16 +334,102 @@ fn build_server_zip(
     zip.write_all(start_sh.as_bytes())?;
 
     if let Some(repo_root) = modpack_dir.parent() {
-        for host_file in ["pregen-chunky.txt", "README-HOSTING.md"] {
+        for host_file in ["pregen-chunky.txt", "README-HOSTING.md", "setup-windows-firewall.ps1"] {
             let p = repo_root.join("server-hosting").join(host_file);
             if p.exists() {
                 add_file_to_zip(&mut zip, host_file, &p, opts)?;
             }
         }
+        let frp_dir = repo_root.join("server-hosting").join("frp");
+        if frp_dir.exists() {
+            add_dir_to_zip(&mut zip, &frp_dir, "frp", opts, &[])?;
+        }
     }
 
     zip.finish()?;
     println!("  Built Dedicated Server pack: {}", out_path.display());
+    Ok(())
+}
+
+/// Builds a lightweight delta overrides archive containing `modpack/` overrides
+/// (excluding dedicated `server.properties`) plus non-Modrinth-CDN client artifacts
+/// (such as FTB Maven jars) so `aetherial-sync` can fast-sync updates without downloading ~700 MB zips.
+fn build_overrides_zip(
+    lock: &PackLock,
+    modpack_dir: &Path,
+    cached_files: &BTreeMap<String, PathBuf>,
+    out_path: &Path,
+) -> Result<()> {
+    let file = File::create(out_path)?;
+    let mut zip = ZipWriter::new(file);
+    let opts = SimpleFileOptions::default().compression_method(zip::CompressionMethod::Deflated);
+
+    for entry in &lock.entries {
+        if entry.side == Side::Server {
+            continue;
+        }
+        if entry.modrinth_cdn_allowed && entry.sha512.is_some() && entry.sha1.is_some() {
+            continue;
+        }
+        let cached = cached_files
+            .get(&entry.id)
+            .ok_or_else(|| anyhow!("Missing cached file for {}", entry.id))?;
+        let dest = format!("{}/{}", target_subdir(&entry.kind), entry.file_name);
+        add_file_to_zip(&mut zip, &dest, cached, opts)?;
+    }
+
+    add_dir_to_zip(&mut zip, modpack_dir, "", opts, &["server.properties"])?;
+    zip.finish()?;
+    println!("  Built Lightweight Overrides archive: {}", out_path.display());
+    Ok(())
+}
+
+/// Builds a ready-to-extract standalone client archive for TLauncher and vanilla-layout launchers.
+fn build_tlauncher_zip(
+    lock: &PackLock,
+    modpack_dir: &Path,
+    cached_files: &BTreeMap<String, PathBuf>,
+    out_path: &Path,
+) -> Result<()> {
+    let file = File::create(out_path)?;
+    let mut zip = ZipWriter::new(file);
+    let opts = SimpleFileOptions::default().compression_method(zip::CompressionMethod::Deflated);
+
+    for entry in &lock.entries {
+        if entry.side == Side::Server {
+            continue;
+        }
+        let cached = cached_files
+            .get(&entry.id)
+            .ok_or_else(|| anyhow!("Missing cached file for {}", entry.id))?;
+        let dest = format!("{}/{}", target_subdir(&entry.kind), entry.file_name);
+        add_file_to_zip(&mut zip, &dest, cached, opts)?;
+    }
+
+    add_dir_to_zip(&mut zip, modpack_dir, "", opts, &["server.properties"])?;
+
+    let readme = format!(
+        "Aetherial Forge v{} ({} + Forge {})\r\n\
+         ================================================================\r\n\
+         HUONG DAN CAI DAT CHO TLAUNCHER / STANDALONE LAUNCHER:\r\n\
+         1. Trong TLauncher, tao / chon phien ban: Forge {}\r\n\
+            (Khuyen nghi bat che do Separate folder per version hoac giai nen vao thu muc game).\r\n\
+         2. Giai nen TOAN BO thu muc trong file zip nay (mods, config, defaultconfigs, kubejs,\r\n\
+            resourcepacks, shaderpacks, options.txt) vao thu muc Minecraft (%APPDATA%\\.minecraft).\r\n\
+         3. Trong TLauncher Settings:\r\n\
+            - Memory allocation: 8192 MB (8 GB) - toi thieu 6144 MB.\r\n\
+            - Java arguments: -XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50\r\n\
+         4. LAN SAU UPDATE CHI CAN CHAY `aetherial-sync.exe` (khong can tai lai 700 MB zip)!\r\n",
+        lock.pack.version,
+        lock.pack.minecraft_version,
+        lock.pack.forge_version,
+        lock.pack.minecraft_version
+    );
+    zip.start_file("README-TLAUNCHER.txt", opts)?;
+    zip.write_all(readme.as_bytes())?;
+
+    zip.finish()?;
+    println!("  Built TLauncher Client archive: {}", out_path.display());
     Ok(())
 }
 

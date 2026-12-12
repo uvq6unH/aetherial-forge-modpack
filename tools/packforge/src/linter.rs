@@ -49,11 +49,14 @@ pub fn lint_mod_lock(lock: &PackLock, report: &mut LintReport) {
         }
     }
 
-    // Mutually incompatible mod pairs
+    // Mutually incompatible or known client-crashing mod pairs/mods
     let incompatible_pairs: &[(&str, &str, &str)] = &[
         ("radium", "canary", "Both are Lithium Forge ports and crash/conflict together"),
         ("embeddium", "rubidium", "Both replace Sodium rendering on Forge"),
         ("embeddium", "sodium", "Cannot mix Embeddium and Sodium"),
+        ("embeddium", "textrues-embeddium-options", "Embeddium 0.3.31 marks textrues_embeddium_options [0.0.0-NOT-COMPATIBLE]"),
+        ("modernfix", "rrls", "RRLS causes async resource-reload race crashes with ModernFix on 250+ modpacks"),
+        ("modern-ui", "immediatelyfast", "ModernUI conflicts with ImmediatelyFast hud_batching/font_atlas_resizing unless heavily disabled"),
         ("oculus", "optifine", "Oculus is incompatible with OptiFine"),
         ("modernfix", "optifine", "OptiFine breaks ModernFix mixins"),
     ];
@@ -63,6 +66,15 @@ pub fn lint_mod_lock(lock: &PackLock, report: &mut LintReport) {
             report
                 .errors
                 .push(format!("Incompatible mods '{}' + '{}': {}", a, b, reason));
+        }
+    }
+
+    for forbidden_prod in ["probejs", "cameraoverhaul", "particular-reforged", "loot-beams"] {
+        if slugs.contains(forbidden_prod) {
+            report.errors.push(format!(
+                "Mod '{}' is blocked from production release due to client stability issues",
+                forbidden_prod
+            ));
         }
     }
 

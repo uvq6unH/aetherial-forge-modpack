@@ -2,13 +2,13 @@
   "pack": {
     "name": "Aetherial Forge: Echoes of Steel & Arcane",
     "slug": "aetherial-forge",
-    "version": "1.1.1",
+    "version": "1.2.0",
     "author": "Aetherial Forge Team",
     "summary": "High-performance 250+ mod Hybrid Tech + Magic + RPG progression pack for Minecraft 1.20.1 Forge with Better Combat, Fresh Animations, KubeJS 5-Age gating, FTB Quests (EN/VI), and Rust packforge pipeline.",
     "minecraft_version": "1.20.1",
     "forge_version": "47.4.29"
   },
-  "resolved_count": 260,
+  "resolved_count": 252,
   "entries": [
     {
       "id": "1OE8wbN0",
@@ -310,25 +310,6 @@
       ]
     },
     {
-      "id": "3sjzyvGR",
-      "slug": "modern-ui",
-      "name": "Modern UI",
-      "source": "modrinth",
-      "kind": "mod",
-      "side": "client",
-      "category": "ui_qol",
-      "version_id": "6ksT8CWg",
-      "version_number": "3.12.0.1",
-      "file_name": "ModernUI-Forge-1.20.1-3.12.0.1-universal.jar",
-      "download_url": "https://cdn.modrinth.com/data/3sjzyvGR/versions/6ksT8CWg/ModernUI-Forge-1.20.1-3.12.0.1-universal.jar",
-      "sha512": "cf9a1bfa25f956a9277639da833a86d59a6a55bc690b6c03d4292bb240cb775c32ecf7ae253db7779757e2c74c5adf2c272c4ecdb35b907027de3ec7534bbd27",
-      "sha1": "fcebe51e3c2ca34793f9b132fa05b5494ffc76a4",
-      "size": 25104473,
-      "modrinth_cdn_allowed": true,
-      "is_dependency": false,
-      "required_dependencies": []
-    },
-    {
       "id": "3ufwT9JF",
       "slug": "ad-astra",
       "name": "Ad Astra",
@@ -491,8 +472,8 @@
       "modrinth_cdn_allowed": true,
       "is_dependency": false,
       "required_dependencies": [
-        "pfjLUfGv",
-        "XxWD5pD3"
+        "XxWD5pD3",
+        "pfjLUfGv"
       ]
     },
     {
@@ -885,12 +866,12 @@
       "kind": "mod",
       "side": "client",
       "category": "optimization",
-      "version_id": "AqaB0PbS",
-      "version_number": "v1.0.12-mc1.20.4-forge",
-      "file_name": "fast-ip-ping-v1.0.12-mc1.20.4-forge.jar",
-      "download_url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/AqaB0PbS/fast-ip-ping-v1.0.12-mc1.20.4-forge.jar",
-      "sha512": "2a8d07bb12f1f718c93d41de8fd2c3a489e46eed6f2f8bbe1a4ca69ebedd7e6cf1b8977c47190dd3a037ea44079d7f8d5b9e7044268a4d9aa380659e235bae06",
-      "sha1": "64414cc4229c909af4095ab5e8a4f3762cd55185",
+      "version_id": "r8NGntOX",
+      "version_number": "v1.0.13-mc1.20.4-forge",
+      "file_name": "fast-ip-ping-v1.0.13-mc1.20.4-forge.jar",
+      "download_url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/r8NGntOX/fast-ip-ping-v1.0.13-mc1.20.4-forge.jar",
+      "sha512": "5fb25354b3f1a62cbdd0c50fe5e8bbf3e9642e373e284503de299aab707b4fd5f30569cb5d1e9a3fd1676927ca91718431feee9ee115f8b1baa0c374832b7993",
+      "sha1": "6ce10d26bd610f59543710114b50ccedbc12e288",
       "size": 10409,
       "modrinth_cdn_allowed": true,
       "is_dependency": false,
@@ -937,25 +918,6 @@
       "required_dependencies": []
     },
     {
-      "id": "ALTwwcC5",
-      "slug": "falling-leaves",
-      "name": "Falling Leaves",
-      "source": "modrinth",
-      "kind": "mod",
-      "side": "client",
-      "category": "animation_combat",
-      "version_id": "DngwHbeg",
-      "version_number": "1.0",
-      "file_name": "Falling leaves 1_20_1-1.0.jar",
-      "download_url": "https://cdn.modrinth.com/data/ALTwwcC5/versions/DngwHbeg/Falling%20leaves%201_20_1-1.0.jar",
-      "sha512": "f2934b8e8680e2b9d2f93a39d61293c0d50511405aef02c37e9b8c612b1df798335db046f28e52e9024cda5c31e11b906f911edd6405612260b5a3a11c3662c8",
-      "sha1": "7f15db2373b26dd2ab47584c329e0c26f0bb4c39",
-      "size": 16442,
-      "modrinth_cdn_allowed": true,
-      "is_dependency": false,
-      "required_dependencies": []
-    },
-    {
       "id": "B0g2vT6l",
       "slug": "rechiseled",
       "name": "Rechiseled",
@@ -973,9 +935,9 @@
       "modrinth_cdn_allowed": true,
       "is_dependency": false,
       "required_dependencies": [
-        "p19vrgc2",
+        "LN9BxssP",
         "rOUBggPv",
-        "LN9BxssP"
+        "p19vrgc2"
       ]
     },
     {
@@ -1015,8 +977,8 @@
       "modrinth_cdn_allowed": true,
       "is_dependency": false,
       "required_dependencies": [
-        "G1hIVOrD",
-        "b1ZV3DIJ"
+        "b1ZV3DIJ",
+        "G1hIVOrD"
       ]
     },
     {
@@ -1598,8 +1560,8 @@
       "modrinth_cdn_allowed": true,
       "is_dependency": false,
       "required_dependencies": [
-        "LNytGWDc",
-        "B3pb093D"
+        "B3pb093D",
+        "LNytGWDc"
       ]
     },
     {
@@ -1652,13 +1614,13 @@
       "kind": "mod",
       "side": "client",
       "category": "animation_combat",
-      "version_id": "kxFDUOmS",
-      "version_number": "2.7.3",
-      "file_name": "firstperson-forge-2.7.3-mc1.20.1.jar",
-      "download_url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/kxFDUOmS/firstperson-forge-2.7.3-mc1.20.1.jar",
-      "sha512": "ffa51fac726c907ff70f77ce3abdeee3cd5b5e6110a89013ec0d4c4749fa73183c06f5828f159ae4dfa6252bb0d52ab2d6c6ad0941e996823b2795de4229e4ad",
-      "sha1": "229a85332b026a027e960919a263742f1eafbbc2",
-      "size": 1726107,
+      "version_id": "JZeQnkgC",
+      "version_number": "2.8.0",
+      "file_name": "firstperson-forge-2.8.0-mc1.20.1.jar",
+      "download_url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/JZeQnkgC/firstperson-forge-2.8.0-mc1.20.1.jar",
+      "sha512": "f4d8df22259427157cdee04301f760f9b073f5a9ae29966892fe278d34ea87aa64cdeac633766c26b81188215bcde27460758446224d37d7e60efdcba8c9a1eb",
+      "sha1": "6e42883f86871830bd09e1795b2b85bc31cfb162",
+      "size": 1725896,
       "modrinth_cdn_allowed": true,
       "is_dependency": false,
       "required_dependencies": [
@@ -1785,27 +1747,6 @@
         "nU0bVIaL",
         "vvuO3ImH",
         "40FYwb4z"
-      ]
-    },
-    {
-      "id": "JJNYRb4B",
-      "slug": "probejs",
-      "name": "ProbeJS",
-      "source": "modrinth",
-      "kind": "mod",
-      "side": "both",
-      "category": "progression",
-      "version_id": "XIxTqWLF",
-      "version_number": "6.0.0",
-      "file_name": "probejs-6.0.0-forge.jar",
-      "download_url": "https://cdn.modrinth.com/data/JJNYRb4B/versions/XIxTqWLF/probejs-6.0.0-forge.jar",
-      "sha512": "ceb52fc0e9aa5fe66121c49fd86caf2dbd64bcca8aad77dea7990f9fb1b4d09c1d49ecbf91d26fb40dabf38bb1c36ec5fb0b0a7ecbcb23cc6a2efdde89031ade",
-      "sha1": "39c6aa4497f49ef462153e14cff4f0b069fde211",
-      "size": 988280,
-      "modrinth_cdn_allowed": true,
-      "is_dependency": false,
-      "required_dependencies": [
-        "umyGl7zF"
       ]
     },
     {
@@ -2407,25 +2348,6 @@
       "required_dependencies": []
     },
     {
-      "id": "QWTmZu53",
-      "slug": "loot-beams",
-      "name": "Loot Beams: Relooted!",
-      "source": "modrinth",
-      "kind": "mod",
-      "side": "client",
-      "category": "animation_combat",
-      "version_id": "Tj2fhhuD",
-      "version_number": "1.20.1",
-      "file_name": "lootbeams-1.20.1-1.2.2.jar",
-      "download_url": "https://cdn.modrinth.com/data/QWTmZu53/versions/Tj2fhhuD/lootbeams-1.20.1-1.2.2.jar",
-      "sha512": "d83a154745f206d5837d703196ed664132c91cdbf865ebd8981d0315162683cdbf033e82dbe68eaf4dee48b8ea93e5586f0c918a453e6fd1a4c34dad27ff6605",
-      "sha1": "2e32454be3a099299a3256f5a2e9a5deac04b4cb",
-      "size": 179606,
-      "modrinth_cdn_allowed": true,
-      "is_dependency": false,
-      "required_dependencies": []
-    },
-    {
       "id": "QdG47OkI",
       "slug": "modelfix",
       "name": "Model Gap Fix",
@@ -2540,27 +2462,6 @@
       "modrinth_cdn_allowed": true,
       "is_dependency": true,
       "required_dependencies": []
-    },
-    {
-      "id": "S1tndFDa",
-      "slug": "textrues-embeddium-options",
-      "name": "TexTrue's Embeddium Options",
-      "source": "modrinth",
-      "kind": "mod",
-      "side": "client",
-      "category": "optimization",
-      "version_id": "r66v9j9a",
-      "version_number": "0.1.5+mc1.20.1",
-      "file_name": "textrues_embeddium_options-0.1.5+mc1.20.1.jar",
-      "download_url": "https://cdn.modrinth.com/data/S1tndFDa/versions/r66v9j9a/textrues_embeddium_options-0.1.5%2Bmc1.20.1.jar",
-      "sha512": "8ab09307f7bf1b61e1486839fddfeef821f50a4c225d41fe500ce60d116ef30d7aaed512286eef7a4609142d7d57968ae441863f1498ffd32f1c7de112a7febe",
-      "sha1": "f35d0566e43cde0c4ffba9ecf893209b2b96b0c8",
-      "size": 163631,
-      "modrinth_cdn_allowed": true,
-      "is_dependency": false,
-      "required_dependencies": [
-        "sk9rgfiA"
-      ]
     },
     {
       "id": "SaCpeal4",
@@ -2689,13 +2590,13 @@
       "kind": "mod",
       "side": "both",
       "category": "tech",
-      "version_id": "lLy4en5X",
-      "version_number": "1.20.1-3.26.26.2283",
-      "file_name": "sophisticatedbackpacks-1.20.1-3.26.26.2283.jar",
-      "download_url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/lLy4en5X/sophisticatedbackpacks-1.20.1-3.26.26.2283.jar",
-      "sha512": "19b2ba3fccfaad74119e35d0075f8c4a71c14c98ebcca6ca3dfaa7e658187aa4761d80d6e53a2bb431d16b608469650db99ec1063b6676b564da0fa7a24e56bd",
-      "sha1": "7fda4592ffdb9999b4c783272e16ea033237d55e",
-      "size": 1350454,
+      "version_id": "WVSWWqHW",
+      "version_number": "1.20.1-3.26.27.2293",
+      "file_name": "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+      "download_url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/WVSWWqHW/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+      "sha512": "36f0ac4b20237f1e2fb5c5559f1cb2a528a45dc6e9e0a4ee8623ce1f435682083caff88cfdd223c11f2239c186a505f8d6b4ac7f35642aa48704f990a5a1abc8",
+      "sha1": "2cb4af9d24eea23fbf4844ecac915a5633b020ac",
+      "size": 1350084,
       "modrinth_cdn_allowed": true,
       "is_dependency": false,
       "required_dependencies": [
@@ -3040,25 +2941,6 @@
       "required_dependencies": []
     },
     {
-      "id": "ZP7xHXtw",
-      "slug": "rrls",
-      "name": "Remove Reloading Screen",
-      "source": "modrinth",
-      "kind": "mod",
-      "side": "client",
-      "category": "optimization",
-      "version_id": "DMHJY7vL",
-      "version_number": "4.0.6.1+mc1.20.1-forge",
-      "file_name": "rrls-4.0.6.1+mc1.20.1-forge.jar",
-      "download_url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/DMHJY7vL/rrls-4.0.6.1%2Bmc1.20.1-forge.jar",
-      "sha512": "825f037e40e904b11f2744e2b6fa2823b7cef41ec9e71c10cf71dd89233ed15a9c4687376af32d9e2ec50be92db3bb0ef818712eb88654489aedf35efd726079",
-      "sha1": "c8f154b0b03dde15c5e901fc7c0c7c701466211d",
-      "size": 277896,
-      "modrinth_cdn_allowed": true,
-      "is_dependency": false,
-      "required_dependencies": []
-    },
-    {
       "id": "ZVzW5oNS",
       "slug": "incendium",
       "name": "Incendium Legacy",
@@ -3259,9 +3141,9 @@
       "modrinth_cdn_allowed": true,
       "is_dependency": false,
       "required_dependencies": [
-        "6avVoBVB",
+        "hYykXjDp",
         "lhGA9TYQ",
-        "hYykXjDp"
+        "6avVoBVB"
       ]
     },
     {
@@ -3473,13 +3355,13 @@
       "kind": "mod",
       "side": "client",
       "category": "animation_combat",
-      "version_id": "YOYpWGZg",
-      "version_number": "6.3.11",
-      "file_name": "AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
-      "download_url": "https://cdn.modrinth.com/data/fM515JnW/versions/YOYpWGZg/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
-      "sha512": "fe83669162df1b24702f3f2356273db57bf7baca1ada2a5d269ec4354eb99ad768338f3c3ef33e791c5bed89b04ed46a1d23a08ce1b48e220f4fee2c3ccef856",
-      "sha1": "61f0bcbfd404de4aeb0627b5b83a72d069fb1825",
-      "size": 53432741,
+      "version_id": "EzjT7FgT",
+      "version_number": "6.3.12",
+      "file_name": "AmbientSounds_FORGE_v6.3.12_mc1.20.1.jar",
+      "download_url": "https://cdn.modrinth.com/data/fM515JnW/versions/EzjT7FgT/AmbientSounds_FORGE_v6.3.12_mc1.20.1.jar",
+      "sha512": "d04fe99f9e159dc03be3940b7e41a8e71f123ae8f45ae1c885015cf36b28cd7b35f5e43aa498b3eccdb1ebf2def9dd263cee32c285b9bc33a949c86bd64c31c4",
+      "sha1": "1df48ac0981bac8c9abf7252262660a5212ea2e5",
+      "size": 53433581,
       "modrinth_cdn_allowed": true,
       "is_dependency": false,
       "required_dependencies": [
@@ -3589,13 +3471,13 @@
       "kind": "mod",
       "side": "both",
       "category": "multiplayer",
-      "version_id": "2001.3.8",
-      "version_number": "2001.3.8",
-      "file_name": "ftb-chunks-forge-2001.3.8.jar",
-      "download_url": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-chunks-forge/2001.3.8/ftb-chunks-forge-2001.3.8.jar",
-      "sha512": "a00ca6b6053a0e3b0d29fc787656d5ac35a7b6bc1818eb75082af427c42ef8a31b5f2c7e0833e6e79763b0080e44662e7bac977269894898812ff74ebc63bd3c",
-      "sha1": "ee2d0cdac6d2ca31f43da30f76dff8c6bae9d687",
-      "size": 1159043,
+      "version_id": "2001.3.9",
+      "version_number": "2001.3.9",
+      "file_name": "ftb-chunks-forge-2001.3.9.jar",
+      "download_url": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-chunks-forge/2001.3.9/ftb-chunks-forge-2001.3.9.jar",
+      "sha512": "5efbb6dd2d44365bdb7250611a4b38e4868fd040b89bb3e3351845b8c43f9341c7d743b45802e4e07731e1547f08b14187e74606be1dad8296e0c105ca33d9b7",
+      "sha1": "f825a9f97817c7d918f4b35078919c59bfbe7123",
+      "size": 1160817,
       "modrinth_cdn_allowed": false,
       "is_dependency": false,
       "required_dependencies": []
@@ -3762,13 +3644,13 @@
       "kind": "mod",
       "side": "both",
       "category": "tech",
-      "version_id": "Zh1lP6aA",
-      "version_number": "1.20.1-1.5.28.2262",
-      "file_name": "sophisticatedstorage-1.20.1-1.5.28.2262.jar",
-      "download_url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/Zh1lP6aA/sophisticatedstorage-1.20.1-1.5.28.2262.jar",
-      "sha512": "d7d13691cdf042d59158f6f26565b00599c5fd4288c3e8ce383eeb30922fe4efc3949342376b3539cf0e39bf527fc3c992db479be1b68d90f36f5f832b030956",
-      "sha1": "06eb8a802972dd2064e57f921cdedc8a15dc0804",
-      "size": 2124594,
+      "version_id": "i41v0lcg",
+      "version_number": "1.20.1-1.5.29.2277",
+      "file_name": "sophisticatedstorage-1.20.1-1.5.29.2277.jar",
+      "download_url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/i41v0lcg/sophisticatedstorage-1.20.1-1.5.29.2277.jar",
+      "sha512": "f6157a64a364f44661e084f1c94a437b41dbb21a6a129378d94246ee10062833256cd48f23665780efbd521eda4cd1681007ca1d4bed96f1ac1809ec5f074c37",
+      "sha1": "8688b4985ff43def3d0b2bb87d74c3d191449555",
+      "size": 2124668,
       "modrinth_cdn_allowed": true,
       "is_dependency": false,
       "required_dependencies": [
@@ -4173,27 +4055,6 @@
       "required_dependencies": []
     },
     {
-      "id": "m0oRwcZx",
-      "slug": "cameraoverhaul",
-      "name": "Camera Overhaul",
-      "source": "modrinth",
-      "kind": "mod",
-      "side": "client",
-      "category": "animation_combat",
-      "version_id": "Apl3bbtA",
-      "version_number": "2.1.2-forge+mc.1.20-1.20.5",
-      "file_name": "CameraOverhaul-v2.1.2-forge+mc[1.20-1.20.5].jar",
-      "download_url": "https://cdn.modrinth.com/data/m0oRwcZx/versions/Apl3bbtA/CameraOverhaul-v2.1.2-forge%2Bmc%5B1.20-1.20.5%5D.jar",
-      "sha512": "a4cfa6b09269fb2937498d46d4af1ed7f04e02be68250e37ffc5cf8c8635d34657922bae8e9a57409365b23e0dbb95e714071a4ccdd49010dbc39b1381a4f45b",
-      "sha1": "2b9e4499b00449e670a9dd399dddbb9cd7c0e531",
-      "size": 139791,
-      "modrinth_cdn_allowed": true,
-      "is_dependency": false,
-      "required_dependencies": [
-        "9s6osm5g"
-      ]
-    },
-    {
       "id": "mH8wdmqr",
       "slug": "max-health-fix",
       "name": "Max Health Fix",
@@ -4515,25 +4376,6 @@
       ]
     },
     {
-      "id": "pYFUU6cq",
-      "slug": "particular-reforged",
-      "name": "Particular ✨ Reforged",
-      "source": "modrinth",
-      "kind": "mod",
-      "side": "client",
-      "category": "animation_combat",
-      "version_id": "6DSHr27W",
-      "version_number": "1.6.2",
-      "file_name": "particular-1.20.1-Forge-1.6.2.jar",
-      "download_url": "https://cdn.modrinth.com/data/pYFUU6cq/versions/6DSHr27W/particular-1.20.1-Forge-1.6.2.jar",
-      "sha512": "55cafba60c5873db682d1d92d5a0a9b758e749db95ba905739b2c82b4e14dff96c1511955bb1bcce5526aaa6de63e1e186cf857c6029c292629158892c1918e6",
-      "sha1": "ac3121f0bc4a19a12e6c18bc445a4e9461477846",
-      "size": 577581,
-      "modrinth_cdn_allowed": true,
-      "is_dependency": false,
-      "required_dependencies": []
-    },
-    {
       "id": "pfjLUfGv",
       "slug": "botania",
       "name": "Botania",
@@ -4573,8 +4415,8 @@
       "modrinth_cdn_allowed": true,
       "is_dependency": false,
       "required_dependencies": [
-        "C95ReXie",
-        "Rw1NrDzF"
+        "Rw1NrDzF",
+        "C95ReXie"
       ]
     },
     {
@@ -4798,10 +4640,10 @@
       "modrinth_cdn_allowed": true,
       "is_dependency": false,
       "required_dependencies": [
-        "vvuO3ImH",
-        "PuyPazRT",
+        "8BmcQJ2H",
         "692GClaE",
-        "8BmcQJ2H"
+        "vvuO3ImH",
+        "PuyPazRT"
       ]
     },
     {
@@ -4940,8 +4782,8 @@
       "modrinth_cdn_allowed": true,
       "is_dependency": false,
       "required_dependencies": [
-        "hmD6rrUJ",
-        "umyGl7zF"
+        "umyGl7zF",
+        "hmD6rrUJ"
       ]
     },
     {
@@ -5082,8 +4924,8 @@
       "modrinth_cdn_allowed": true,
       "is_dependency": false,
       "required_dependencies": [
-        "sk9knFPE",
-        "lhGA9TYQ"
+        "lhGA9TYQ",
+        "sk9knFPE"
       ]
     },
     {

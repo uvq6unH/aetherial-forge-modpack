@@ -1,0 +1,23 @@
+# FRP Client config - run on your Home PC alongside the Aetherial Forge Dedicated Server
+# Download FRP Windows amd64: https://github.com/fatedier/frp/releases
+# Run: .\frpc.exe -c frpc.toml
+# Friends connect in Minecraft Multiplayer -> Direct Connect: <YOUR_VN_VPS_IP>:25565
+
+serverAddr = "YOUR_VN_VPS_PUBLIC_IP"
+serverPort = 7000
+auth.method = "token"
+auth.token = "CHANGE_ME_TO_A_LONG_RANDOM_SECRET"
+
+[[proxies]]
+name = "minecraft-tcp"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 25565
+remotePort = 25565
+
+[[proxies]]
+name = "voicechat-udp"
+type = "udp"
+localIP = "127.0.0.1"
+localPort = 24454
+remotePort = 24454

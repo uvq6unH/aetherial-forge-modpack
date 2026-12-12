@@ -1,7 +1,7 @@
 [pack]
 name = "Aetherial Forge: Echoes of Steel & Arcane"
 slug = "aetherial-forge"
-version = "1.1.1"
+version = "1.2.0"
 author = "Aetherial Forge Team"
 summary = "High-performance 250+ mod Hybrid Tech + Magic + RPG progression pack for Minecraft 1.20.1 Forge with Better Combat, Fresh Animations, KubeJS 5-Age gating, FTB Quests (EN/VI), and Rust packforge pipeline."
 minecraft_version = "1.20.1"
@@ -20,10 +20,7 @@ slug = "rubidium-extra"
 category = "optimization"
 side = "client"
 
-[[mods]]
-slug = "textrues-embeddium-options"
-category = "optimization"
-side = "client"
+# textrues-embeddium-options removed: Embeddium 0.3.31 marks it [0.0.0-NOT-COMPATIBLE]
 
 [[mods]]
 slug = "oculus"
@@ -115,10 +112,7 @@ slug = "fast-ip-ping"
 category = "optimization"
 side = "client"
 
-[[mods]]
-slug = "rrls"
-category = "optimization"
-side = "client"
+# rrls removed: async reload screen causes race crashes with ModernFix on 250+ mods
 
 [[mods]]
 slug = "log-begone"
@@ -145,9 +139,7 @@ slug = "modelfix"
 category = "optimization"
 side = "client"
 
-# ============================================================
-# 2. ANIMATIONS, COMBAT & IMMERSION
-# ============================================================
+# immediatelyfast kept; modern-ui removed to avoid hud_batching/tooltip crash
 [[mods]]
 slug = "better-combat"
 category = "animation_combat"
@@ -183,10 +175,7 @@ slug = "itemphysic-lite"
 category = "animation_combat"
 side = "client"
 
-[[mods]]
-slug = "cameraoverhaul"
-category = "animation_combat"
-side = "client"
+# cameraoverhaul removed: non-Maven versionRange >=1.20 <=1.20.5 causes client issues
 
 [[mods]]
 slug = "sound-physics-remastered"
@@ -198,15 +187,7 @@ slug = "ryoamiclights"
 category = "animation_combat"
 side = "client"
 
-[[mods]]
-slug = "particular-reforged"
-category = "animation_combat"
-side = "client"
-
-[[mods]]
-slug = "falling-leaves"
-category = "animation_combat"
-side = "client"
+# particular-reforged and falling-leaves removed (client crashes / menu-leaf mod)
 
 [[mods]]
 slug = "wavey-capes"
@@ -735,10 +716,7 @@ slug = "lootjs"
 category = "progression"
 side = "both"
 
-[[mods]]
-slug = "probejs"
-category = "progression"
-side = "both"
+# probejs removed: dev-only KubeJS typings generator crashes/unneeded in prod client
 
 [[mods]]
 slug = "almostunified"
@@ -886,10 +864,7 @@ slug = "better-advancements"
 category = "ui_qol"
 side = "client"
 
-[[mods]]
-slug = "modern-ui"
-category = "ui_qol"
-side = "client"
+# modern-ui removed: conflicts with ImmediatelyFast and Legendary Tooltips
 
 [[mods]]
 slug = "rightclickharvest"
@@ -1026,10 +1001,7 @@ slug = "easy-piglins"
 category = "ui_qol"
 side = "both"
 
-[[mods]]
-slug = "loot-beams"
-category = "animation_combat"
-side = "client"
+# loot-beams removed: client rendering conflict
 
 [[mods]]
 slug = "better-third-person"

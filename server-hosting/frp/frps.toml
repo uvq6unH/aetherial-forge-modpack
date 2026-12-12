@@ -1,0 +1,10 @@
+# FRP Server config - place on your Vietnam VPS (Ubuntu/Debian/Alpine)
+# Download FRP: https://github.com/fatedier/frp/releases
+# Open VPS firewall ports: 7000/tcp (FRP tunnel), 25565/tcp (Minecraft), 24454/udp (Simple Voice Chat)
+
+bindPort = 7000
+auth.method = "token"
+auth.token = "CHANGE_ME_TO_A_LONG_RANDOM_SECRET"
+
+# Optional compression reduces bandwidth spikes across CGNAT
+transport.tcpMux = true

@@ -1,8 +1,4 @@
-mod builder;
-mod linter;
-mod manifest;
-mod resolver;
-mod server_tester;
+use packforge::{builder, linter, manifest, resolver, server_tester};
 
 use anyhow::{anyhow, Context, Result};
 use clap::{Parser, Subcommand};
@@ -100,6 +96,8 @@ fn main() -> Result<()> {
             println!("  Modrinth:   {}", outputs.mrpack_path.display());
             println!("  CurseForge: {}", outputs.curseforge_path.display());
             println!("  Server:     {}", outputs.server_pack_path.display());
+            println!("  Overrides:  {}", outputs.overrides_path.display());
+            println!("  TLauncher:  {}", outputs.tlauncher_path.display());
         }
         Commands::TestServer { timeout } => {
             let lock = load_lock(&lock_path)?;
